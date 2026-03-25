@@ -8,11 +8,11 @@ reduced API p95 latency 85% and operated Kubernetes clusters at 99.5% uptime.
 
 ## Stack I work in daily
 
-Languages:  Python · TypeScript · SQL · Go (learning)
-Backend:    FastAPI · Node.js · REST · gRPC · Async workers
-Infra:      AWS (EC2, RDS, Lambda, S3) · Docker · Kubernetes · Terraform
-Data:       PostgreSQL · Redis · Kafka · Airflow · Redshift
-DevOps:     GitHub Actions · CI/CD · Prometheus · Grafana
+### Languages:  Python · TypeScript · SQL · Go (learning)
+### Backend:    FastAPI · Node.js · REST · gRPC · Async workers
+### Infra:      AWS (EC2, RDS, Lambda, S3) · Docker · Kubernetes · Terraform
+### Data:       PostgreSQL · Redis · Kafka · Airflow · Redshift
+### DevOps:     GitHub Actions · CI/CD · Prometheus · Grafana
 
 ## Selected Work
 

@@ -89,4 +89,6 @@ My public work spans production-oriented AI applications, data engineering syste
 
 ## Connect
 
-The best way to explore or discuss my work is through [GitHub](https://github.com/Sarishc) and the issue or discussion areas of the projects above.
+[LinkedIn](https://www.linkedin.com/in/sarishrchavan) · [GitHub](https://github.com/Sarishc)
+
+For project-specific questions, use the issue or discussion area in the relevant repository.

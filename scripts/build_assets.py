@@ -221,7 +221,7 @@ def nav_pill(label: str, primary: bool) -> str:
 
 def snapshot() -> str:
     c = DARK
-    W, H = 1000, 150
+    W, H = 1000, 176
     s = svg_open(W, H, "Engineering snapshot: " + "; ".join(f"{n} {l}" for n, l, _ in SNAPSHOT))
     gap = 14
     cw = (W - gap * 3) / 4
@@ -231,9 +231,9 @@ def snapshot() -> str:
             f'<g transform="translate({x:.1f} 0)">'
             f'<rect x="0.5" y="0.5" width="{cw - 1:.1f}" height="{H - 1}" rx="14" fill="{c["bg0"]}" stroke="{c["line"]}"/>'
             f'<rect x="18" y="20" width="22" height="3" rx="1.5" fill="{[c["emerald"], c["indigo"], c["cyan"], c["amber"]][i]}"/>'
-            f'<text x="18" y="76" font-family="{SANS}" font-size="40" font-weight="700" letter-spacing="-1" fill="{c["text"]}">{esc(num)}</text>'
-            f'<text x="18" y="104" font-family="{SANS}" font-size="16" font-weight="600" fill="{c["sub"]}">{esc(label)}</text>'
-            f'<text x="18" y="128" font-family="{MONO}" font-size="12" fill="{c["muted"]}">{esc(sub)}</text></g>'
+            f'<text x="18" y="84" font-family="{SANS}" font-size="50" font-weight="700" letter-spacing="-1" fill="{c["text"]}">{esc(num)}</text>'
+            f'<text x="18" y="118" font-family="{SANS}" font-size="21" font-weight="600" fill="{c["sub"]}">{esc(label)}</text>'
+            f'<text x="18" y="150" font-family="{MONO}" font-size="13" fill="{c["muted"]}">{esc(sub)}</text></g>'
         )
     return s + "</svg>\n"
 

@@ -13,9 +13,9 @@
 
 <table>
 <tr>
-<td width="33%" valign="top"><h3>2 live products</h3><sub><a href="https://heliox-ai.vercel.app">Heliox AI</a> (demo mode) and <a href="https://agentreadyai.app">AgentReady</a></sub></td>
-<td width="33%" valign="top"><h3>674 tests pass</h3><sub>DarwinUX unit suite, run locally 2026-12-06. Heliox unit and integration CI is green. <a href="docs/profile-audit.md#verified-numbers">Method</a></sub></td>
-<td width="33%" valign="top"><h3>18 / 18 eval cases</h3><sub>DarwinUX golden set: prompt injection, malformed output, provider failures. <a href="#ai-reliability">Details</a></sub></td>
+<td width="33%" valign="top"><b>2 live products</b><br /><sub><a href="https://heliox-ai.vercel.app">Heliox AI</a> (demo mode) and <a href="https://agentreadyai.app">AgentReady</a></sub></td>
+<td width="33%" valign="top"><b>674 tests pass</b><br /><sub>DarwinUX unit suite, run locally 2026-12-06. Heliox unit and integration CI is green. <a href="docs/profile-audit.md#verified-numbers">Method</a></sub></td>
+<td width="33%" valign="top"><b>18 / 18 eval cases</b><br /><sub>DarwinUX golden set: prompt injection, malformed output, provider failures. <a href="#ai-reliability">Details</a></sub></td>
 </tr>
 </table>
 
@@ -74,7 +74,7 @@ I'm a full-stack AI engineer who likes the part of a product nobody has figured 
 <br />
 
 **[Engram](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs): a memory layer any LLM app can share.** It ingests text, PDFs, images, video and chat exports, and transcribes audio with Whisper. Retrieval re-ranks vector matches by recency and importance, and a knowledge graph links what it learns. Switching OpenAI, Anthropic, Gemini or a local model is configuration, not a rewrite.<br />
-<sub>**Status:** open source, prototype · 161 test functions (CI currently failing) · **Stack:** Python · FastAPI · Chroma or Pinecone · Next.js · [Engram architecture](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/blob/main/docs/architecture.md)</sub>
+<sub>**Status:** open source, prototype · 144 pytest tests (CI currently failing) · **Stack:** Python · FastAPI · Chroma or Pinecone · Next.js · [Engram architecture](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/blob/main/docs/architecture.md)</sub>
 
 **Versionwell: evidence-backed migrations when APIs change.** It diffs OpenAPI specs to find breaking changes, maps them to the code that uses them, and proposes patches. Each patch is validated in an ephemeral sandbox before anyone reviews it, and customer code is treated as untrusted throughout.<br />
 <sub>**Status:** in development, private. No public demo yet.</sub>
@@ -89,7 +89,7 @@ I'm a full-stack AI engineer who likes the part of a product nobody has figured 
 | :-- | :-- | :-- |
 | [ContextOS](https://github.com/Sarishc/ContextOS) | AI layer over internal knowledge, with tool calling | FastAPI · React · FAISS · Gemini |
 | [DeltaIQ](https://github.com/Sarishc/DeltaIQ) | Document change intelligence and impact alerts | FastAPI · PostgreSQL · TypeScript |
-| [Forge AI](https://github.com/Sarishc/Forge-AI) | Agentic pipeline orchestration on durable workflows | TypeScript · Temporal · BullMQ |
+| [Forge AI](https://github.com/Sarishc/Forge-AI) | Prototype: AI-planned data jobs behind a verifier and human approval; connectors are stubs | TypeScript · Temporal · BullMQ |
 | [NOVA Voice AI](https://github.com/Sarishc/NOVA-Voice-AI) | Voice assistant with calendar and email tools | Python · Whisper · OpenAI |
 | [Trackwise](https://github.com/Sarishc/Trackwise) | Documents to trackable cases and evidence | Next.js · FastAPI · MinIO |
 | [Video Lakehouse](https://github.com/Sarishc/Real-Time-Video-Streaming-Analytics-Lakehouse) | Streaming analytics reference pipeline | Kafka · Spark · Delta Lake |

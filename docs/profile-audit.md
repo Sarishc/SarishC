@@ -13,8 +13,8 @@ Every number shown on the profile (v3) can be reproduced with the commands below
 | DarwinUX golden hypothesis cases | 18 / 18 | `make hypothesis-eval` with the deterministic fake provider: cases_meeting_all_expectations 18/18, failure_handling 13/13, component_accuracy 5/5 | local run, 2026-12-06, isolated Postgres 17 + pgvector |
 | DarwinUX retrieval recall@5 | 0.885 | `make memory-eval`, 26 golden queries, `standard` chunker (149 chunks): P@5 0.469 · R@5 0.885 · MRR 0.626 | same run |
 | Heliox CI | passing | GitHub Actions `CI` on `main` @ `177ea6a`: lint, type check, unit tests, integration tests, frontend build, GPU agent, dependency scan all green | [Actions](https://github.com/Sarishc/Heliox-AI/actions) |
-| Heliox test functions | 803 | `grep -rE "^\s*(async )?def test_" --include="*.py" . \| wc -l` on `177ea6a` | count, not a run |
-| Engram test functions | 161 | same command on `17e3fa4`. Engram's CI is currently **failing**, so the profile does not claim these pass | count, not a run |
+| Heliox test functions | 799 | `def test_` functions in `test_*.py` files on `177ea6a` (backend 761, GPU agent 21, CLI 17). Corrected on 2026-12-07: the earlier 803 also counted four API route handlers named `test_*` | count, not a run |
+| Engram test functions | 144 | `def test_` functions in `tests/test_*.py` on `9c9aca6`, plus 16 Playwright tests in 4 spec files. Corrected on 2026-12-07: the earlier 161 also counted 3 conftest fixtures, an example and a smoke script. Engram's CI is currently **failing**, so the profile does not claim these pass | count, not a run |
 
 ```bash
 # darwin-ux, with a local Postgres (pgvector) on the port in .env
@@ -29,10 +29,10 @@ Status is what the code and deployments show, not what a README claims.
 
 | Repository | Visibility | Status | Evidence | On profile |
 | --- | --- | --- | --- | --- |
-| Heliox-AI | public | **Live product** | Vercel deployment, Terraform/Helm, 4 CI workflows, OTel/Prometheus/Sentry, 803 tests | flagship card, real screenshot (demo mode, labeled) |
+| Heliox-AI | public | **Live product** | Vercel deployment, Terraform/Helm, 4 CI workflows, OTel/Prometheus/Sentry, 799 tests | flagship card, real screenshot (demo mode, labeled) |
 | AgentReady | private | **Live product** | agentreadyai.app; Next.js, tRPC, Prisma (60 models), Clerk, Stripe, durable scan state machine | flagship card, homepage screenshot; source stays private |
 | darwin-ux | public | **Open-source system, research-grade** | LangGraph graph, pgvector, lease-based durable queue, 674 unit tests passing locally, 11 golden sets | featured card (real eval output) + animated architecture |
-| Engram-A-Universal-Memory-Layer-for-LLMs | public | **Open-source library/service, prototype** | pluggable LLM and vector providers, recency/importance re-ranking, knowledge graph, 161 test functions (CI failing) | collapsed text entry |
+| Engram-A-Universal-Memory-Layer-for-LLMs | public | **Open-source library/service, prototype** | pluggable LLM and vector providers, recency/importance re-ranking, knowledge graph, 144 pytest tests (CI failing) | collapsed text entry |
 | versionwell | private | **In development** | early private codebase | collapsed text entry, labeled "in development, private"; no screenshots |
 | ContextOS, DeltaIQ, Forge-AI, NOVA-Voice-AI, Trackwise, Real-Time-Video-Streaming-Analytics-Lakehouse | public | Earlier builds / prototypes | working code, smaller scope | "Earlier builds" table |
 | Continuum-AI, Continuum-AI-Mobile-Application-, Lokl, RAG-Chatbot, AI-Ready-Data-Platform…, AI-Agent-for-Project-Management, Stratify-AI, Apply-AI, FamilyOS | public | Prototypes / experiments | varying completeness | not featured; can appear in the live activity feed |

@@ -1,26 +1,27 @@
-# Profile audit: v2 redesign
+# Profile audit
 
 Audited 2026-12-06 against public GitHub data and local clones of the flagship repositories. Nothing in this audit was changed in the audited repositories. Items that need the owner's decision are listed under [Flags](#flags-for-the-owner).
 
 ## Verified numbers
 
-Every number shown on the profile can be reproduced with the commands below.
+Every number shown on the profile (v3) can be reproduced with the commands below. "Passing" means a suite was executed; "test functions" means tests that are written, counted but not run.
 
-| Claim on the profile | Value | How it is counted | Source |
+| Claim on the profile | Value | How it was established | Source |
 | --- | --- | --- | --- |
 | Live products | 2 | Publicly reachable production URLs: `heliox-ai.vercel.app` (sign-in and demo mode) and `agentreadyai.app` | HTTP 200 on 2026-12-06 |
-| Flagship builds | 5 | Heliox AI, AgentReady, DarwinUX, Engram, Versionwell. Products with a defined user and either architecture docs or a live deployment | repository list below |
-| Automated tests | 1,400+ (1,498 counted) | Python test functions: Heliox AI 803 · DarwinUX 534 · Engram 161. DarwinUX's 49 Vitest cases are **not** included | see command |
-| Per-repo approximations | ~800 · ~530 · ~160 | Same count, rounded down to the nearest 10 | see command |
+| DarwinUX tests pass | 674 | `make test` (unit suite) on darwin-ux `a36d978`: **674 passed, 245 deselected** (integration tests need Postgres and were not part of this run) | local run, 2026-12-06 |
+| DarwinUX golden hypothesis cases | 18 / 18 | `make hypothesis-eval` with the deterministic fake provider: cases_meeting_all_expectations 18/18, failure_handling 13/13, component_accuracy 5/5 | local run, 2026-12-06, isolated Postgres 17 + pgvector |
+| DarwinUX retrieval recall@5 | 0.885 | `make memory-eval`, 26 golden queries, `standard` chunker (149 chunks): P@5 0.469 · R@5 0.885 · MRR 0.626 | same run |
+| Heliox CI | passing | GitHub Actions `CI` on `main` @ `177ea6a`: lint, type check, unit tests, integration tests, frontend build, GPU agent, dependency scan all green | [Actions](https://github.com/Sarishc/Heliox-AI/actions) |
+| Heliox test functions | 803 | `grep -rE "^\s*(async )?def test_" --include="*.py" . \| wc -l` on `177ea6a` | count, not a run |
+| Engram test functions | 161 | same command on `17e3fa4`. Engram's CI is currently **failing**, so the profile does not claim these pass | count, not a run |
 
 ```bash
-# run inside each cloned repository (default branch)
-grep -rE "^\s*(async )?def test_" --include="*.py" . | wc -l
+# darwin-ux, with a local Postgres (pgvector) on the port in .env
+make migrate && make test && make memory-ingest && make memory-eval && make hypothesis-eval
 ```
 
-Commits measured: Heliox-AI `177ea6a`, darwin-ux `a36d978`, Engram `17e3fa4`. Tests are counted as written, not as passing. CI status lives in each repository.
-
-Two numbers the profile deliberately avoids: user, revenue or adoption figures (none are public), and GitHub stars or contribution totals (they say nothing about product quality).
+Numbers the profile deliberately avoids: users, revenue or adoption figures (none are public), and GitHub stars or contribution totals (they say nothing about product quality).
 
 ## Repository classification
 
@@ -30,9 +31,9 @@ Status is what the code and deployments show, not what a README claims.
 | --- | --- | --- | --- | --- |
 | Heliox-AI | public | **Live product** | Vercel deployment, Terraform/Helm, 4 CI workflows, OTel/Prometheus/Sentry, 803 tests | flagship card, real screenshot (demo mode, labeled) |
 | AgentReady | private | **Live product** | agentreadyai.app; Next.js, tRPC, Prisma (60 models), Clerk, Stripe, durable scan state machine | flagship card, homepage screenshot; source stays private |
-| darwin-ux | public | **Open-source system, research-grade** | LangGraph graph, pgvector, lease-based durable queue, 534 tests, 5 design docs | featured card + animated architecture |
-| Engram-A-Universal-Memory-Layer-for-LLMs | public | **Open-source library/service** | pluggable LLM and vector providers, hybrid retrieval, 161 tests | collapsed card |
-| versionwell | private | **In development** | early private codebase | collapsed card, labeled "early, private"; no screenshots |
+| darwin-ux | public | **Open-source system, research-grade** | LangGraph graph, pgvector, lease-based durable queue, 674 unit tests passing locally, 11 golden sets | featured card (real eval output) + animated architecture |
+| Engram-A-Universal-Memory-Layer-for-LLMs | public | **Open-source library/service, prototype** | pluggable LLM and vector providers, recency/importance re-ranking, knowledge graph, 161 test functions (CI failing) | collapsed text entry |
+| versionwell | private | **In development** | early private codebase | collapsed text entry, labeled "in development, private"; no screenshots |
 | ContextOS, DeltaIQ, Forge-AI, NOVA-Voice-AI, Trackwise, Real-Time-Video-Streaming-Analytics-Lakehouse | public | Earlier builds / prototypes | working code, smaller scope | "Earlier builds" table |
 | Continuum-AI, Continuum-AI-Mobile-Application-, Lokl, RAG-Chatbot, AI-Ready-Data-Platform…, AI-Agent-for-Project-Management, Stratify-AI, Apply-AI, FamilyOS | public | Prototypes / experiments | varying completeness | not featured; can appear in the live activity feed |
 | Notebook and BI analyses (Airbnb, Climate, Covid trade, EV market, International debt, Tesla LSTM, Marketing Power BI, Job market) | public | Learning / analysis projects | Jupyter notebooks, dashboards | not featured |

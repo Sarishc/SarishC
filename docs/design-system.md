@@ -11,7 +11,7 @@ Code lives in `scripts/brand.py`; this page explains the choices. The reasoning 
 
 ## Colour
 
-Graphics are **self-contained dark panels**, so they read as intentional product surfaces on both GitHub themes. The hero and activity cards also ship a light variant, served with `<picture>` and `prefers-color-scheme`.
+Every graphic ships a **light and a dark variant**, plus a stacked **mobile** layout where the desktop one would be unreadable on a phone. They are served with `<picture>` media queries on `prefers-color-scheme` and `max-width: 1011px` (see [maintenance.md](maintenance.md#responsive-and-theme-variants)). The one exception is terminal output inside a card, which stays dark in both themes, the way a real terminal does.
 
 | Token | Dark | Light | Use |
 | --- | --- | --- | --- |
@@ -43,10 +43,10 @@ Contrast against the panel (computed, worst case across `bg0`/`bg1`): body `sub`
 | Panel | every SVG | 16–18 px radius, 1 px border, charcoal→navy gradient, 24 px grid at 60% opacity |
 | Chip | product cards | mono 12 px, pill, `panel2` fill |
 | Status pill | product cards | mono uppercase; emerald = live, project accent = open source, amber = in development |
-| Nav pill | under the hero | 38 px tall, one primary (indigo) for the contact action |
-| Metric card | snapshot | coloured 3 px tick, 40 px number, label, mono source line |
-| Browser frame | flagship cards | real screenshot, URL bar shows the real domain, caption names the source |
-| Architecture illustration | DarwinUX, Engram, Versionwell | always labeled "ARCHITECTURE ILLUSTRATION". Never styled to look like a screenshot |
+| Text nav | under the hero | plain Markdown anchors: readable, accessible and tiny on mobile |
+| Proof row | under the nav | three-cell HTML table of verified numbers, each with its source; text, not an image |
+| Capability table | AI engineering | capability · evidence link · verification status, inside `<details>` |
+| Browser frame | product cards | real screenshot or verbatim terminal output; the URL bar names the real source and the caption says where the capture came from |
 
 ## Motion
 
@@ -57,6 +57,6 @@ Contrast against the panel (computed, worst case across `bg0`/`bg1`): body `sub`
 
 ## Layout
 
-- Graphics are authored at 1000–1200 px wide and placed at `width="100%"`, so they scale down to 390 px phones. Body text in graphics is never below 11 px at 1000 px, which stays legible at the ~830 px GitHub column.
+- Desktop graphics are authored at 1000–1200 px and mobile graphics at 600 px, both placed at `width="100%"`. Mobile type is 15–21 px at 600 px, so it renders at roughly 8–11 px in a 293 px phone column. Every fact is also in Markdown, so the image is never the only way to read it.
 - Two-column layouts are avoided; GitHub stacks them unpredictably on mobile.
 - Depth goes in `<details>`. Above the fold: identity, nav, contact, numbers and the first product.

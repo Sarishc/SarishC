@@ -65,7 +65,7 @@ Items 2–4 were not changed, because each is outside the profile scope or needs
 | Performance and maintainability | 5 | 4 | Generator script, snake and link-check workflows |
 | **Total** | **100** | **65** | |
 
-The after score is in [the final report section](#after-score-v2).
+The after scores are in [v2](#after-score-v2) and [v3](#after-score-v3).
 
 ## After score (v2)
 
@@ -90,5 +90,28 @@ Measured on the live profile (logged out) at 1440, 1280, 768 and 390 px, in ligh
 | 3 s: identity | Pass. The hero states name, role and promise |
 | 10 s: strongest products | Pass. Heliox is the first section, AgentReady second |
 | 30 s: skills and experience | Pass. Snapshot, intro, capability map and stack are all visible without expanding |
+
+## After score (v3)
+
+Measured on the live profile (main @ 24d93cc, logged out) on 2026-12-07 at 320, 390, 768 and 1280 px, in light and dark mode. At every combination the correct `<picture>` variant loaded, 9 of 9 images rendered, and page and README overflow were 0 px.
+
+| Category | Weight | v2 | v3 | Evidence |
+| --- | --: | --: | --: | --- |
+| First impression and visual quality | 15 | 13 | 14 | Hero with a proof row (2 live products · 674 tests · 18/18 evals) above the fold |
+| Personal branding | 10 | 9 | 9 | Unchanged positioning; keywords added to the intro |
+| Product showcase | 15 | 13 | 14 | All three flagship cards are real captures, including verbatim DarwinUX eval output, plus a Heliox walkthrough GIF. Not 15: AgentReady shows its homepage only |
+| AI engineering credibility | 15 | 13 | 14 | 5 categories, every row links to code and carries a verification status. Not 15: many rows are "In code" only |
+| Zero-to-one product ownership | 10 | 9 | 9 | "How I build" table with a real example per step |
+| Interactivity and navigation | 10 | 8 | 8 | Nav anchors, 10 `<details>` blocks, back-to-top. Still limited by GitHub (no JS); the interactive version is the local prototype |
+| Full-stack engineering credibility | 10 | 9 | 9 | Stack table collapsed; every item backed by a product |
+| Architecture and engineering evidence | 5 | 5 | 5 | DarwinUX loop + trade-offs; Heliox Mermaid with corrected infra wording |
+| Mobile and theme compatibility | 5 | 4 | 5 | Dedicated mobile variants for the hero, cards and diagrams; verified down to 320 px |
+| Performance and maintainability | 5 | 5 | 5 | Fewer assets, activity feed filtered to substantive changes, validator passes |
+| **Total** | **100** | **88** | **92** | |
+
+Review passes (2026-12-07):
+- **Accuracy:** every number in the README was rechecked against its source. Heliox CI on main is green (the separate "Deploy to AWS" workflow fails, and the README does not claim automatic deploys). DarwinUX has 9 golden-set files.
+- **Recruiter skim:** name, role, proof and the first product are all visible within one 1280 px screen.
+- **Accessibility:** every image has descriptive alt text; the activity graphic has a linked text equivalent; link texts are unique. Known nit: the proof row uses `<h3>` inside a table before the first `<h2>`.
 | 2 min: architecture and AI depth | Pass. DarwinUX loop, trade-offs, Heliox architecture, eval and safety docs |
 | 5 min: code, docs, demos | Pass. Live, source and architecture links on every public product |

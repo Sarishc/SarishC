@@ -1,0 +1,34 @@
+# Checks every link and image in the README so the profile never shows a dead link.
+name: Link check
+
+on:
+  push:
+    branches: [main]
+    paths: ["README.md", "assets/**"]
+  schedule:
+    - cron: "41 6 * * 1" # weekly, Monday 06:41 UTC
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+jobs:
+  lychee:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+
+      - name: Check links
+        uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
+        with:
+          # LinkedIn blocks automated requests (HTTP 999); excluded to avoid false failures.
+          args: >-
+            --no-progress
+            --max-retries 3
+            --accept 200,206,429
+            --exclude linkedin\.com
+            README.md
+          fail: true

@@ -5,12 +5,22 @@
     "ContextOS",
     "DeltaIQ",
     "Engram-A-Universal-Memory-Layer-for-LLMs",
+    "Forge-AI",
     "Heliox-AI",
+    "NOVA-Voice-AI",
     "Real-Time-Video-Streaming-Analytics-Lakehouse",
     "Trackwise",
     "darwin-ux"
   ],
   "shipping": [
+    {
+      "repo": "ContextOS",
+      "date": "2026-12-07",
+      "kind": "fix",
+      "subject": "Npm audit fix for browserslist (GHSA-c83g-rgw3-j3cx) and baseline-browser-mapping",
+      "pr": null,
+      "url": "https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d"
+    },
     {
       "repo": "Heliox-AI",
       "date": "2026-11-04",
@@ -50,36 +60,28 @@
       "subject": "Refactor AI prompt and tool execution",
       "pr": null,
       "url": "https://github.com/Sarishc/ContextOS/commit/ed62c45b1d512c3ee6f96b64839f88243f1f08fe"
-    },
-    {
-      "repo": "ContextOS",
-      "date": "2026-01-06",
-      "kind": "feature",
-      "subject": "Initialize ContextOS AI Assistant project",
-      "pr": null,
-      "url": "https://github.com/Sarishc/ContextOS/commit/621f36235d53bee62289054b34344953854d72fe"
     }
   ],
   "languages": [
     {
       "language": "Python",
-      "share": 0.6778
+      "share": 0.6616
     },
     {
       "language": "TypeScript",
-      "share": 0.1763
+      "share": 0.1963
     },
     {
       "language": "HTML",
-      "share": 0.1057
+      "share": 0.097
     },
     {
       "language": "Shell",
-      "share": 0.0176
+      "share": 0.023
     },
     {
       "language": "HCL",
-      "share": 0.0094
+      "share": 0.0086
     },
     {
       "language": "CSS",
@@ -87,7 +89,7 @@
     },
     {
       "language": "Other",
-      "share": 0.0088
+      "share": 0.0091
     }
   ]
 }

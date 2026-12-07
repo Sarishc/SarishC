@@ -23,12 +23,12 @@ I'm a full-stack AI engineer who likes the part of a product nobody has figured 
 
 ## Products
 
-<a href="https://heliox-ai.vercel.app"><picture>
+<picture>
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/products/heliox-card-dark-mobile.jpg" />
   <source media="(max-width: 1011px)" srcset="assets/products/heliox-card-light-mobile.jpg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/products/heliox-card-dark.jpg" />
   <img src="assets/products/heliox-card-light.jpg" width="100%" alt="Heliox AI, GPU cost intelligence for ML teams. Screenshot of the live dashboard in public demo mode with sample data." />
-</picture></a>
+</picture>
 
 **Heliox AI: GPU cost intelligence for ML teams.** Heliox shows which model, team and job is spending the GPU budget, and how much of it sat idle. A Kubernetes agent measures busy vs. allocated GPU-hours, and AWS, GCP and Azure bills feed one attribution engine. Every major metric can show its own formula and inputs. Spend with no agent data is reported as *unmeasured*, never silently estimated.
 
@@ -45,24 +45,24 @@ I'm a full-stack AI engineer who likes the part of a product nobody has figured 
 
 </details>
 
-<a href="https://agentreadyai.app"><picture>
+<picture>
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/products/agentready-card-dark-mobile.jpg" />
   <source media="(max-width: 1011px)" srcset="assets/products/agentready-card-light-mobile.jpg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/products/agentready-card-dark.jpg" />
   <img src="assets/products/agentready-card-light.jpg" width="100%" alt="AgentReady, how AI assistants see, cite and rank your brand. Screenshot of the public homepage at agentreadyai.app." />
-</picture></a>
+</picture>
 
 **AgentReady: how AI assistants see, cite and rank your brand.** AgentReady runs the same prompts through ChatGPT, Claude, Gemini, Perplexity and Grok, then shows a company how it is described and what to change. Scans run on durable orchestration, so a scan where one engine fails finishes as *partial* with useful results instead of failing whole.
 
 <sub>**Status:** live · **Stack:** Next.js · tRPC · Prisma (60 models) · PostgreSQL · Clerk orgs · Stripe billing<br />
 [Open AgentReady](https://agentreadyai.app) · The source is private; I'm happy to walk through the architecture on a call</sub>
 
-<a href="https://github.com/Sarishc/darwin-ux"><picture>
+<picture>
   <source media="(max-width: 1011px) and (prefers-color-scheme: dark)" srcset="assets/products/darwinux-card-dark-mobile.jpg" />
   <source media="(max-width: 1011px)" srcset="assets/products/darwinux-card-light-mobile.jpg" />
   <source media="(prefers-color-scheme: dark)" srcset="assets/products/darwinux-card-dark.jpg" />
   <img src="assets/products/darwinux-card-light.jpg" width="100%" alt="DarwinUX, software that proposes its own UX fixes behind human gates. Real terminal output of a local evaluation run: 18 of 18 golden hypothesis cases meet expectations, 13 of 13 failure-handling cases, retrieval recall at 5 of 0.885." />
-</picture></a>
+</picture>
 
 **DarwinUX: software that proposes its own UX fixes, behind human gates.** It turns user telemetry into evidence and researches fixes with a bounded LangGraph graph. Candidate UI changes are tested in a sandbox and then in a controlled experiment. The AI writes schema-validated specs, never source code, and nothing ships without human approval.
 

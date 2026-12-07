@@ -120,29 +120,16 @@ What I've implemented in code — not just installed.
 <br />
 
 ```mermaid
-flowchart LR
-  subgraph Clusters["Customer GPU clusters"]
-    A["DaemonSet agent<br/>NVML utilization"]
-  end
-  subgraph Clouds["Cloud billing"]
-    AWS["AWS Cost Explorer"]
-    GCP["GCP BigQuery Billing"]
-    AZ["Azure Cost Mgmt"]
-  end
+flowchart TB
+  A["K8s DaemonSet agent<br/>NVML GPU utilization"] -->|usage snapshots| API
+  B["AWS · GCP · Azure<br/>billing exports"] -->|cost snapshots| API
   UI["Next.js app"] --> API
-  A -->|usage snapshots| API
-  AWS & GCP & AZ -->|cost snapshots| API
-  subgraph Core["FastAPI service"]
-    API["API · auth · RBAC<br/>rate limiting"]
-    ATTR["Attribution engine<br/>idle waste · cost per model"]
-    SVC["Forecasting · anomalies<br/>reports · recommendations"]
-  end
-  API --> ATTR --> SVC
-  API --- PG[("PostgreSQL")]
-  API --- RD[("Redis")]
-  SVC -->|alerts| SL["Slack · email"]
-  Core -.-> OBS["OpenTelemetry · Prometheus · Sentry"]
-  Core -.->|Terraform| INFRA["AWS ECS Fargate · RDS · ElastiCache · ALB"]
+  API["FastAPI · auth · RBAC · rate limiting"] --> ATTR["Attribution engine<br/>idle waste · cost per model"]
+  ATTR --> SVC["Forecasts · anomalies · reports"]
+  API --- DB[("PostgreSQL · Redis")]
+  SVC --> SL["Slack · email alerts"]
+  API -.-> OBS["OpenTelemetry · Prometheus · Sentry"]
+  API -.-> INFRA["Terraform → ECS Fargate · RDS · ElastiCache"]
 ```
 
 </details>

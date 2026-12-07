@@ -1,5 +1,5 @@
-# Rebuilds the generated SVGs (static visuals + live activity cards) from the
-# scripts in this repo and commits them only when the output actually changed.
+# Rebuilds the generated SVGs (static visuals + live activity cards) and the
+# linked activity list in README.md, and commits only when the output changed.
 # Flagship screenshot cards are rendered locally (scripts/render_flagships.py),
 # not here, so no browser is installed in CI.
 name: Update profile assets
@@ -40,12 +40,12 @@ jobs:
 
       - name: Commit only if something changed
         run: |
-          if git diff --quiet -- assets; then
+          if git diff --quiet -- assets README.md; then
             echo "No asset changes; nothing to commit."
             exit 0
           fi
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add assets
+          git add assets README.md
           git commit -m "chore(assets): refresh generated profile visuals [skip ci]"
           git push

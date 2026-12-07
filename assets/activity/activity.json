@@ -2,90 +2,92 @@
   "user": "Sarishc",
   "window_days": 365,
   "repos_counted": [
-    "AI-Agent-for-Project-Management",
-    "AI-Ready-Data-Platform-for-LLM-RAG-Applications",
-    "City-Scale-Real-Time-Traffic-Mobility-Intelligence-Platform",
     "ContextOS",
-    "Continuum-AI",
-    "Continuum-AI-Mobile-Application-",
     "DeltaIQ",
     "Engram-A-Universal-Memory-Layer-for-LLMs",
-    "FamilyOS",
     "Heliox-AI",
-    "Lokl",
-    "Portfolio",
-    "RAG-Chatbot",
     "Real-Time-Video-Streaming-Analytics-Lakehouse",
     "Trackwise",
-    "darwin-ux",
-    "dynamo-log-report-fixed"
+    "darwin-ux"
   ],
   "shipping": [
     {
       "repo": "Heliox-AI",
       "date": "2026-11-04",
-      "subject": "feat(cost): add shadow-only cloud ledger adapters and durable orchestration (Step 6F) (#19)",
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/ac3f9bd69b5a25947c874cba50a2e01f75e8e4d6"
+      "kind": "merged PR",
+      "subject": "Require explicit approval for production and artifact releases",
+      "pr": 20,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/177ea6a897c2265a5d055956bc32df74354da807"
     },
     {
       "repo": "Heliox-AI",
       "date": "2026-11-04",
-      "subject": "Require explicit approval for production and artifact releases (#20)",
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/177ea6a897c2265a5d055956bc32df74354da807"
+      "kind": "feature",
+      "subject": "Add shadow-only cloud ledger adapters and durable orchestration",
+      "pr": 19,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/ac3f9bd69b5a25947c874cba50a2e01f75e8e4d6"
     },
     {
       "repo": "darwin-ux",
       "date": "2026-09-28",
-      "subject": "feat: add human-gated generation promotion and rollback",
+      "kind": "feature",
+      "subject": "Add human-gated generation promotion and rollback",
+      "pr": null,
       "url": "https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8"
     },
     {
       "repo": "darwin-ux",
       "date": "2026-09-28",
-      "subject": "feat: add human-gated experiment evaluation",
+      "kind": "feature",
+      "subject": "Add human-gated experiment evaluation",
+      "pr": null,
       "url": "https://github.com/Sarishc/darwin-ux/commit/af53363fb01af02679722c6bec57eaf7ad4aeb96"
     },
     {
       "repo": "ContextOS",
-      "date": "2026-08-13",
-      "subject": "ci: validate frontend build and backend syntax (#2)",
-      "url": "https://github.com/Sarishc/ContextOS/commit/dd63edcfa09a8e8403c577351da6ab0447f45f1b"
+      "date": "2026-01-06",
+      "kind": "feature",
+      "subject": "Refactor AI prompt and tool execution",
+      "pr": null,
+      "url": "https://github.com/Sarishc/ContextOS/commit/ed62c45b1d512c3ee6f96b64839f88243f1f08fe"
     },
     {
-      "repo": "Continuum-AI-Mobile-Application-",
-      "date": "2026-04-13",
-      "subject": "feat: Continuum AI mobile \u2014 predictions, family, meds, web fixes, worker",
-      "url": "https://github.com/Sarishc/Continuum-AI-Mobile-Application-/commit/c74af8b83162d1af45a6409009b773266415d7dd"
+      "repo": "ContextOS",
+      "date": "2026-01-06",
+      "kind": "feature",
+      "subject": "Initialize ContextOS AI Assistant project",
+      "pr": null,
+      "url": "https://github.com/Sarishc/ContextOS/commit/621f36235d53bee62289054b34344953854d72fe"
     }
   ],
   "languages": [
     {
       "language": "Python",
-      "share": 0.5838
+      "share": 0.6778
     },
     {
       "language": "TypeScript",
-      "share": 0.2805
+      "share": 0.1763
     },
     {
       "language": "HTML",
-      "share": 0.0789
-    },
-    {
-      "language": "JavaScript",
-      "share": 0.018
+      "share": 0.1057
     },
     {
       "language": "Shell",
-      "share": 0.0135
+      "share": 0.0176
     },
     {
       "language": "HCL",
-      "share": 0.0069
+      "share": 0.0094
+    },
+    {
+      "language": "CSS",
+      "share": 0.0044
     },
     {
       "language": "Other",
-      "share": 0.0184
+      "share": 0.0088
     }
   ]
 }

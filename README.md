@@ -15,7 +15,7 @@
 <tr>
 <td width="33%" valign="top"><b>2 live products</b><br /><sub><a href="https://heliox-ai.vercel.app">Heliox AI</a> (demo mode) and <a href="https://agentreadyai.app">AgentReady</a></sub></td>
 <td width="33%" valign="top"><b>674 tests pass</b><br /><sub>DarwinUX unit suite, run locally 2026-12-06. Heliox unit and integration CI is green. <a href="docs/profile-audit.md#verified-numbers">Method</a></sub></td>
-<td width="33%" valign="top"><b>18 / 18 eval cases</b><br /><sub>DarwinUX golden set: prompt injection, malformed output, provider failures. <a href="#ai-reliability">Details</a></sub></td>
+<td width="33%" valign="top"><b>18 / 18 eval cases</b><br /><sub>DarwinUX hypothesis golden set, including prompt-injection and malformed-output cases. <a href="#ai-reliability">Details</a></sub></td>
 </tr>
 </table>
 
@@ -73,10 +73,10 @@ I'm a full-stack AI engineer who likes the part of a product nobody has figured 
 <summary><b>Two more products</b>: Engram (open source) and Versionwell (in development)</summary>
 <br />
 
-**[Engram](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs): a memory layer any LLM app can share.** It ingests text, PDFs, images, video and chat exports, and transcribes audio with Whisper. Retrieval re-ranks vector matches by recency and importance, and a knowledge graph links what it learns. Switching OpenAI, Anthropic, Gemini or a local model is configuration, not a rewrite.<br />
+**[Engram](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs): a memory layer any LLM app can share.** It ingests text, PDFs, images, video and chat exports, and transcribes audio with Whisper. Retrieval re-ranks vector matches by recency and importance, and a knowledge graph (spaCy entity extraction) links what it learns. Switching embedding providers (OpenAI, Google or local) or the completion model (OpenAI, Anthropic or Google) is configuration, not a rewrite.<br />
 <sub>**Status:** open source, prototype · 144 pytest tests (CI currently failing) · **Stack:** Python · FastAPI · Chroma or Pinecone · Next.js · [Engram architecture](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/blob/main/docs/architecture.md)</sub>
 
-**Versionwell: evidence-backed migrations when APIs change.** It diffs OpenAPI specs to find breaking changes, maps them to the code that uses them, and proposes patches. Each patch is validated in an ephemeral sandbox before anyone reviews it, and customer code is treated as untrusted throughout.<br />
+**Versionwell: evidence-backed migrations when APIs change.** It diffs OpenAPI specs to find breaking changes, maps them to the code that uses them, and proposes patches. For npm projects, each patch is validated in a locked-down, offline sandbox on a synthetic patched snapshot before anyone reviews it, and customer code is treated as untrusted throughout.<br />
 <sub>**Status:** in development, private. No public demo yet.</sub>
 
 </details>

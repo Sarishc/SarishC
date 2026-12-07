@@ -41,9 +41,9 @@ Status is what the code and deployments show, not what a README claims.
 
 ## Flags for the owner
 
-None of these were changed, because each one is outside the profile scope or needs your decision.
+Items 2–4 were not changed, because each is outside the profile scope or needs your decision.
 
-1. **Stratify-AI tracks `.env` and `frontend/.env` in a public repository.** Most values are placeholders. `frontend/.env`, however, holds non-placeholder values for `ENCRYPTION_KEY`, `JWT_SECRET_KEY` and `POSTGRES_PASSWORD`. Values were not read into this audit. Recommended: delete the files, add them to `.gitignore`, and rotate those secrets anywhere they were used. Removing them from history needs a history rewrite, which is destructive and so requires your separate approval.
+1. **Stratify-AI tracked `.env` and `frontend/.env` in a public repository.** `frontend/.env` held non-placeholder values for `ENCRYPTION_KEY`, `JWT_SECRET_KEY` and `POSTGRES_PASSWORD`; values were not read into this audit. **Resolved 2026-12-06** with the owner's approval in [Stratify-AI#1](https://github.com/Sarishc/Stratify-AI/pull/1), which stops tracking both files. They remain in git history, so rotate those secrets anywhere they were used. A history rewrite was not done.
 2. **City-Scale-Real-Time-Traffic-Mobility-Intelligence-Platform** is an empty repository (size 0). Its description claims "processing 5M+ events/day with <10s latency". Recommended: add the code or reword the description; it is not referenced on the profile.
 3. **Electric-Vehicle-s-Market-Size-Analysis…**: the description begins with a pasted AI-assistant preamble ("Here's a version under 350 characters:").
 4. **schavan-fb315c8b-…** and **dynamo-log-report-fixed** look like assessment or scratch repositories. Consider whether they should be public.

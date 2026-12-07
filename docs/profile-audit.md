@@ -68,4 +68,26 @@ The after score is in [the final report section](#after-score-v2).
 
 ## After score (v2)
 
-Filled in after browser QA. See the final implementation report.
+Measured on the live profile (logged out) at 1440, 1280, 768 and 390 px, in light and dark mode, on 2026-12-06.
+
+| Category | Weight | v1 | v2 | Evidence |
+| --- | --: | --: | --: | --- |
+| First impression and visual quality | 15 | 9 | 13 | Compact theme-aware hero; one design system across 20 generated assets |
+| Personal branding | 10 | 7 | 9 | Positioning line, bio, hero and CTA tell one story |
+| Product showcase | 15 | 9 | 13 | Two real screenshots with source captions, DarwinUX featured, rest collapsed. Not 15: three products have illustrations only |
+| AI engineering credibility | 15 | 11 | 13 | Capability map tagged to projects, with 7 evidence links to code and docs |
+| Zero-to-one product ownership | 10 | 7 | 9 | Lifecycle with a real project per step; 2 live products |
+| Interactivity and navigation | 10 | 3 | 8 | 7 working nav anchors, 5 `<details>` blocks, back-to-top. Limited by GitHub (no JS) |
+| Full-stack engineering credibility | 10 | 8 | 9 | Stack of 34 items, every one backed by a product |
+| Architecture and engineering evidence | 5 | 4 | 5 | Animated DarwinUX loop + trade-offs; Heliox Mermaid + design decisions |
+| Mobile and theme compatibility | 5 | 3 | 4 | `<picture>` light/dark verified. Text inside graphics is small at 390 px (GitHub scales images to the column) |
+| Performance and maintainability | 5 | 4 | 5 | Stdlib generators, daily workflow that commits only on change, validator in CI |
+| **Total** | **100** | **65** | **88** | |
+
+| Test | Result |
+| --- | --- |
+| 3 s: identity | Pass. The hero states name, role and promise |
+| 10 s: strongest products | Pass. Heliox is the first section, AgentReady second |
+| 30 s: skills and experience | Pass. Snapshot, intro, capability map and stack are all visible without expanding |
+| 2 min: architecture and AI depth | Pass. DarwinUX loop, trade-offs, Heliox architecture, eval and safety docs |
+| 5 min: code, docs, demos | Pass. Live, source and architecture links on every public product |

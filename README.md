@@ -1,4 +1,5 @@
 <a name="top"></a>
+
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="assets/hero/hero-light.svg" />

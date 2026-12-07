@@ -1,0 +1,91 @@
+{
+  "user": "Sarishc",
+  "window_days": 365,
+  "repos_counted": [
+    "AI-Agent-for-Project-Management",
+    "AI-Ready-Data-Platform-for-LLM-RAG-Applications",
+    "City-Scale-Real-Time-Traffic-Mobility-Intelligence-Platform",
+    "ContextOS",
+    "Continuum-AI",
+    "Continuum-AI-Mobile-Application-",
+    "DeltaIQ",
+    "Engram-A-Universal-Memory-Layer-for-LLMs",
+    "FamilyOS",
+    "Heliox-AI",
+    "Lokl",
+    "Portfolio",
+    "RAG-Chatbot",
+    "Real-Time-Video-Streaming-Analytics-Lakehouse",
+    "Trackwise",
+    "darwin-ux",
+    "dynamo-log-report-fixed"
+  ],
+  "shipping": [
+    {
+      "repo": "Heliox-AI",
+      "date": "2026-11-04",
+      "subject": "feat(cost): add shadow-only cloud ledger adapters and durable orchestration (Step 6F) (#19)",
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/ac3f9bd69b5a25947c874cba50a2e01f75e8e4d6"
+    },
+    {
+      "repo": "Heliox-AI",
+      "date": "2026-11-04",
+      "subject": "Require explicit approval for production and artifact releases (#20)",
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/177ea6a897c2265a5d055956bc32df74354da807"
+    },
+    {
+      "repo": "darwin-ux",
+      "date": "2026-09-28",
+      "subject": "feat: add human-gated generation promotion and rollback",
+      "url": "https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8"
+    },
+    {
+      "repo": "darwin-ux",
+      "date": "2026-09-28",
+      "subject": "feat: add human-gated experiment evaluation",
+      "url": "https://github.com/Sarishc/darwin-ux/commit/af53363fb01af02679722c6bec57eaf7ad4aeb96"
+    },
+    {
+      "repo": "ContextOS",
+      "date": "2026-08-13",
+      "subject": "ci: validate frontend build and backend syntax (#2)",
+      "url": "https://github.com/Sarishc/ContextOS/commit/dd63edcfa09a8e8403c577351da6ab0447f45f1b"
+    },
+    {
+      "repo": "Continuum-AI-Mobile-Application-",
+      "date": "2026-04-13",
+      "subject": "feat: Continuum AI mobile \u2014 predictions, family, meds, web fixes, worker",
+      "url": "https://github.com/Sarishc/Continuum-AI-Mobile-Application-/commit/c74af8b83162d1af45a6409009b773266415d7dd"
+    }
+  ],
+  "languages": [
+    {
+      "language": "Python",
+      "share": 0.5838
+    },
+    {
+      "language": "TypeScript",
+      "share": 0.2805
+    },
+    {
+      "language": "HTML",
+      "share": 0.0789
+    },
+    {
+      "language": "JavaScript",
+      "share": 0.018
+    },
+    {
+      "language": "Shell",
+      "share": 0.0135
+    },
+    {
+      "language": "HCL",
+      "share": 0.0069
+    },
+    {
+      "language": "Other",
+      "share": 0.0184
+    }
+  ]
+}

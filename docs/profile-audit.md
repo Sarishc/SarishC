@@ -1,0 +1,71 @@
+# Profile audit: v2 redesign
+
+Audited 2026-12-06 against public GitHub data and local clones of the flagship repositories. Nothing in this audit was changed in the audited repositories. Items that need the owner's decision are listed under [Flags](#flags-for-the-owner).
+
+## Verified numbers
+
+Every number shown on the profile can be reproduced with the commands below.
+
+| Claim on the profile | Value | How it is counted | Source |
+| --- | --- | --- | --- |
+| Live products | 2 | Publicly reachable production URLs: `heliox-ai.vercel.app` (sign-in and demo mode) and `agentreadyai.app` | HTTP 200 on 2026-12-06 |
+| Flagship builds | 5 | Heliox AI, AgentReady, DarwinUX, Engram, Versionwell. Products with a defined user and either architecture docs or a live deployment | repository list below |
+| Automated tests | 1,400+ (1,498 counted) | Python test functions: Heliox AI 803 · DarwinUX 534 · Engram 161. DarwinUX's 49 Vitest cases are **not** included | see command |
+| Per-repo approximations | ~800 · ~530 · ~160 | Same count, rounded down to the nearest 10 | see command |
+
+```bash
+# run inside each cloned repository (default branch)
+grep -rE "^\s*(async )?def test_" --include="*.py" . | wc -l
+```
+
+Commits measured: Heliox-AI `177ea6a`, darwin-ux `a36d978`, Engram `17e3fa4`. Tests are counted as written, not as passing. CI status lives in each repository.
+
+Two numbers the profile deliberately avoids: user, revenue or adoption figures (none are public), and GitHub stars or contribution totals (they say nothing about product quality).
+
+## Repository classification
+
+Status is what the code and deployments show, not what a README claims.
+
+| Repository | Visibility | Status | Evidence | On profile |
+| --- | --- | --- | --- | --- |
+| Heliox-AI | public | **Live product** | Vercel deployment, Terraform/Helm, 4 CI workflows, OTel/Prometheus/Sentry, 803 tests | flagship card, real screenshot (demo mode, labeled) |
+| AgentReady | private | **Live product** | agentreadyai.app; Next.js, tRPC, Prisma (60 models), Clerk, Stripe, durable scan state machine | flagship card, homepage screenshot; source stays private |
+| darwin-ux | public | **Open-source system, research-grade** | LangGraph graph, pgvector, lease-based durable queue, 534 tests, 5 design docs | featured card + animated architecture |
+| Engram-A-Universal-Memory-Layer-for-LLMs | public | **Open-source library/service** | pluggable LLM and vector providers, hybrid retrieval, 161 tests | collapsed card |
+| versionwell | private | **In development** | early private codebase | collapsed card, labeled "early, private"; no screenshots |
+| ContextOS, DeltaIQ, Forge-AI, NOVA-Voice-AI, Trackwise, Real-Time-Video-Streaming-Analytics-Lakehouse | public | Earlier builds / prototypes | working code, smaller scope | "Earlier builds" table |
+| Continuum-AI, Continuum-AI-Mobile-Application-, Lokl, RAG-Chatbot, AI-Ready-Data-Platform…, AI-Agent-for-Project-Management, Stratify-AI, Apply-AI, FamilyOS | public | Prototypes / experiments | varying completeness | not featured; can appear in the live activity feed |
+| Notebook and BI analyses (Airbnb, Climate, Covid trade, EV market, International debt, Tesla LSTM, Marketing Power BI, Job market) | public | Learning / analysis projects | Jupyter notebooks, dashboards | not featured |
+| Forks (ECC, MLOS, typeorm, career-ops, free-claude-code, …) | public | Forks, not original work | `fork: true` | excluded everywhere, including activity |
+| SarishC | public | This profile | — | excluded from activity so asset refreshes never count as work |
+
+## Flags for the owner
+
+None of these were changed, because each one is outside the profile scope or needs your decision.
+
+1. **Stratify-AI tracks `.env` and `frontend/.env` in a public repository.** Most values are placeholders. `frontend/.env`, however, holds non-placeholder values for `ENCRYPTION_KEY`, `JWT_SECRET_KEY` and `POSTGRES_PASSWORD`. Values were not read into this audit. Recommended: delete the files, add them to `.gitignore`, and rotate those secrets anywhere they were used. Removing them from history needs a history rewrite, which is destructive and so requires your separate approval.
+2. **City-Scale-Real-Time-Traffic-Mobility-Intelligence-Platform** is an empty repository (size 0). Its description claims "processing 5M+ events/day with <10s latency". Recommended: add the code or reword the description; it is not referenced on the profile.
+3. **Electric-Vehicle-s-Market-Size-Analysis…**: the description begins with a pasted AI-assistant preamble ("Here's a version under 350 characters:").
+4. **schavan-fb315c8b-…** and **dynamo-log-report-fixed** look like assessment or scratch repositories. Consider whether they should be public.
+
+## Before score (v1 profile, main @ v1)
+
+| Category | Weight | v1 | Why |
+| --- | --: | --: | --- |
+| First impression and visual quality | 15 | 9 | Hero SVG and illustrated cards, but a long wall of text below the fold |
+| Personal branding | 10 | 7 | Clear positioning line; generic section headings |
+| Product showcase | 15 | 9 | Five products, but no real screenshots and 4-paragraph descriptions |
+| AI engineering credibility | 15 | 11 | Capability → project table with real evidence |
+| Zero-to-one product ownership | 10 | 7 | Lifecycle graphic with no project examples |
+| Interactivity and navigation | 10 | 3 | No navigation; two `<details>` blocks |
+| Full-stack engineering credibility | 10 | 8 | Broad stack table backed by products |
+| Architecture and engineering evidence | 5 | 4 | Two Mermaid diagrams |
+| Mobile and theme compatibility | 5 | 3 | Product SVGs dark-only; long tables on mobile |
+| Performance and maintainability | 5 | 4 | Generator script, snake and link-check workflows |
+| **Total** | **100** | **65** | |
+
+The after score is in [the final report section](#after-score-v2).
+
+## After score (v2)
+
+Filled in after browser QA. See the final implementation report.

@@ -1,19 +1,20 @@
-# Checks every link and image in the README so the profile never shows a dead link.
-name: Link check
+# Guards the public profile: valid SVGs, no missing files or anchors, alt text on
+# every image, no credentials in tracked files, and no dead external links.
+name: Validate profile
 
 on:
   push:
     branches: [main]
-    paths: ["README.md", "assets/**"]
+  pull_request:
   schedule:
-    - cron: "41 6 * * 1" # weekly, Monday 06:41 UTC
+    - cron: "41 6 * * 1" # weekly, Monday 06:41 UTC — catches links that rot
   workflow_dispatch:
 
 permissions:
   contents: read
 
 jobs:
-  lychee:
+  validate:
     runs-on: ubuntu-latest
     timeout-minutes: 10
     steps:
@@ -21,7 +22,10 @@ jobs:
         with:
           persist-credentials: false
 
-      - name: Check links
+      - name: Structure, accessibility and secret checks
+        run: python3 scripts/validate_profile.py
+
+      - name: External links
         uses: lycheeverse/lychee-action@e7477775783ea5526144ba13e8db5eec57747ce8 # v2.9.0
         with:
           # LinkedIn blocks automated requests (HTTP 999); excluded to avoid false failures.

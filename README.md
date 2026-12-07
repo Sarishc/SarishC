@@ -1,122 +1,101 @@
-<div align="center">
+<a name="top"></a>
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/hero/hero-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/hero/hero-light.svg" />
+  <img src="assets/hero/hero-dark.svg" width="100%" alt="Sarish Chavan — I build AI products from 0 to 1. Full-Stack AI Engineer, Product Builder, Systems Thinker." />
+</picture>
 
-<img src="assets/hero.svg" width="100%" alt="Sarish Chavan — AI Engineer and Full-Stack Product Builder. Building AI-native products from concept to production." />
+<p align="center">
+  <a href="#products"><img src="assets/nav/products.svg" height="34" alt="Products" /></a>
+  <a href="#ai-engineering"><img src="assets/nav/ai.svg" height="34" alt="AI Engineering" /></a>
+  <a href="#architecture"><img src="assets/nav/architecture.svg" height="34" alt="Architecture" /></a>
+  <a href="#stack"><img src="assets/nav/stack.svg" height="34" alt="Technical Stack" /></a>
+  <a href="#activity"><img src="assets/nav/activity.svg" height="34" alt="GitHub Activity" /></a>
+  <a href="https://sarishchavan.vercel.app"><img src="assets/nav/portfolio.svg" height="34" alt="Portfolio (external)" /></a>
+  <a href="#lets-connect"><img src="assets/nav/connect.svg" height="34" alt="Let's connect" /></a>
+</p>
 
-<br />
+<p align="center"><sub><a href="https://www.linkedin.com/in/sarishrchavan">LinkedIn</a> · <a href="https://sarishchavan.vercel.app">Portfolio</a> · <a href="https://heliox-ai.vercel.app">Heliox AI ↗</a> · <a href="https://agentreadyai.app">AgentReady ↗</a></sub></p>
 
-[**Products**](#featured-products) · [**AI engineering**](#ai-engineering) · [**Architecture**](#system-architecture) · [**Stack**](#technical-arsenal) · [**Contact**](#connect)
+<a href="docs/profile-audit.md#verified-numbers"><img src="assets/snapshot/snapshot.svg" width="100%" alt="2 live products (Heliox AI, AgentReady) · 5 flagship builds · 1,400+ automated tests across Heliox, DarwinUX and Engram · end-to-end 0→1 ownership. Click for how each number is counted." /></a>
 
-</div>
+I like the part of a product nobody has figured out yet. I take an idea from a blank repo to something people can use: the data model, the API, the interface, the AI that earns its place, and the tests and infrastructure that keep it honest. Lately that means GPU cost intelligence, AI search visibility, and agents that improve software without being trusted blindly.
 
-<br />
+## Products
 
-## About
+<a href="https://heliox-ai.vercel.app"><img src="assets/products/heliox-card.jpg" width="100%" alt="Heliox AI — GPU cost intelligence for ML teams. Screenshot of the live dashboard in public demo mode with sample data." /></a>
 
-I build AI-native products end to end — from the first problem statement to a deployed, observable system. My work sits where product, backend, and AI meet: multi-LLM platforms, agentic workflows with human-in-the-loop gates, retrieval and memory systems, and the infrastructure that keeps them running.
+**Heliox AI** tells ML teams which model, team and job is spending their GPU budget, and how much of it sat idle. A Kubernetes agent measures busy vs. allocated GPU-hours, and AWS, GCP and Azure bills feed one attribution engine. Every major metric can show its own formula, inputs and confidence.
 
-I own the whole lifecycle. On [Heliox AI](https://github.com/Sarishc/Heliox-AI) that meant a Kubernetes GPU agent, a FastAPI cost-attribution engine across three clouds, a Next.js product, Terraform for AWS, and ~750 automated tests behind CI/CD. On [AgentReady](https://agentreadyai.app) it meant a live multi-tenant SaaS that runs the same prompts across several AI engines, with durable scan orchestration, Stripe billing, and a 60-model data schema.
+<sub>[Live product](https://heliox-ai.vercel.app) · [Source](https://github.com/Sarishc/Heliox-AI) · [Architecture](https://github.com/Sarishc/Heliox-AI/blob/main/ARCHITECTURE.md) · ~800 tests · Terraform · Helm</sub>
 
-I care about systems that are simple to operate, honest about uncertainty, and measured rather than assumed.
+<a href="https://agentreadyai.app"><img src="assets/products/agentready-card.jpg" width="100%" alt="AgentReady — how AI assistants see, cite and rank your brand. Screenshot of the public homepage at agentreadyai.app." /></a>
 
-## What I build
+**AgentReady** shows companies how ChatGPT, Claude, Gemini, Perplexity and Grok describe them, and what to change. It's a multi-tenant SaaS with durable scan orchestration. A scan across five engines can finish as *partial* with useful results instead of failing whole. Stripe billing, Clerk orgs, and a 60-model Prisma schema.
 
-| AI-native products | Agentic & retrieval systems | Production foundations |
-| :-- | :-- | :-- |
-| Multi-LLM SaaS platforms | Bounded LangGraph workflows | FastAPI & Next.js services |
-| AI visibility & analytics tools | RAG, hybrid search, knowledge graphs | PostgreSQL, Redis, queues & workers |
-| Developer infrastructure | Evaluation harnesses & golden sets | Terraform, Docker, Kubernetes, CI/CD |
+<sub>[Live product](https://agentreadyai.app) · Source is private, architecture walkthrough on request</sub>
 
-<br />
+<a href="https://github.com/Sarishc/darwin-ux"><img src="assets/products/darwinux.svg" width="100%" alt="DarwinUX — software that learns how to redesign itself. Architecture illustration, not a screenshot." /></a>
 
-## Featured products
+**DarwinUX** turns user telemetry into evidence, researches UX fixes with a bounded LangGraph graph, and tests candidate UI changes in a sandbox and a controlled experiment. The AI never edits source code and never ships without human approval.
 
-<a href="https://github.com/Sarishc/Heliox-AI"><img src="assets/products/heliox.svg" width="100%" alt="Heliox AI — GPU cost intelligence for ML teams" /></a>
-
-**Problem.** ML teams overspend on GPUs because cloud bills don't say which model, team, or job used the hardware — or how much of it sat idle.<br />
-**What I built.** An NVML-based DaemonSet agent that reports busy vs. allocated GPU-hours, cost ingestion from AWS Cost Explorer, GCP BigQuery Billing and Azure Cost Management, and a single attribution engine that powers the dashboard, reports, forecasts, anomaly alerts and recommendations.<br />
-**Engineering.** Multi-tenant FastAPI with RBAC, rate limiting and brute-force protection · SQLAlchemy 2 + Alembic · Redis · OpenTelemetry, Prometheus, Sentry · Helm chart · Terraform for ECS Fargate, RDS, ElastiCache and ALB · lint, type-check, test and deploy workflows.<br />
-**Differentiator.** Every major metric can return its own formula, inputs, assumptions and confidence (`?include_explain=true`), and spend without agent data is reported as *unmeasured* — not guessed.
-
-[Live product](https://heliox-ai.vercel.app) · [Repository](https://github.com/Sarishc/Heliox-AI) · [Architecture](https://github.com/Sarishc/Heliox-AI/blob/main/ARCHITECTURE.md)
-
-<br />
-
-<a href="https://agentreadyai.app"><img src="assets/products/agentready.svg" width="100%" alt="AgentReady — how AI assistants see, cite, and rank your brand" /></a>
-
-**Problem.** Buyers now ask ChatGPT, Claude, Gemini and Perplexity for recommendations, and most companies can't see whether they're mentioned, how they're described, or what to change.<br />
-**What I built.** A full SaaS: visibility audits across AI engines, 0–100 scoring by citation rate, position, sentiment and consistency, competitor and citation-gap analysis, prompt monitoring, A/B content simulation, llms.txt and JSON-LD generation, CMS integration packages, and an agency multi-client view.<br />
-**Engineering.** Next.js + TypeScript with tRPC · Prisma over a 60-model schema · Clerk organizations · Stripe billing behind launch gates · durable scan orchestration with explicit state transitions, heartbeats, stale-run recovery, and per-provider failure states (`rate_limited`, `timed_out`, `parse_failed`) · staged rollout via feature flags and org allowlists.<br />
-**Differentiator.** Built for partial failure: a scan across five providers can complete as `partial` with useful output instead of failing as a whole.
-
-[Live product](https://agentreadyai.app) · *Source is private — architecture walkthrough available on request.*
-
-<br />
-
-<a href="https://github.com/Sarishc/darwin-ux"><img src="assets/products/darwinux.svg" width="100%" alt="DarwinUX — software that learns how to redesign itself" /></a>
-
-**Problem.** Product teams find UX friction late, and "AI that edits your UI" is unsafe without evidence, evaluation, and a human in control.<br />
-**What I built.** A closed loop: browser telemetry → behavioral signals → product memory retrieval → a bounded LangGraph research graph → a decision gate → a candidate UI-spec mutation → sandboxed evaluation → controlled traffic experiment → human approval, promotion and rollback.<br />
-**Engineering.** FastAPI with a durable PostgreSQL-backed queue and worker · pgvector product memory · provider-agnostic LLM port with deterministic and traced adapters · Zod-validated, allowlisted UI specs rendered in jsdom for sandbox checks · golden-set evals at every stage · OpenTelemetry run tracing · ~530 backend tests plus Vitest.<br />
-**Differentiator.** The AI never edits source code, never ships a change without human approval, and never touches auth, secrets, infrastructure or CI/CD — enforced by design, not convention.
-
-[Repository](https://github.com/Sarishc/darwin-ux) · [Agent architecture](https://github.com/Sarishc/darwin-ux/blob/main/docs/AGENT_ARCHITECTURE.md) · [Evaluation strategy](https://github.com/Sarishc/darwin-ux/blob/main/docs/EVALUATION_STRATEGY.md)
-
-<br />
-
-<a href="https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs"><img src="assets/products/engram.svg" width="100%" alt="Engram — a provider-agnostic memory layer for LLM apps" /></a>
-
-**Problem.** Every LLM app re-implements ingestion, retrieval and memory, usually locked to one model vendor and one vector store.<br />
-**What I built.** A memory service that ingests text, PDFs, images, video and chat exports; retrieves with hybrid search; builds a knowledge graph; and answers with memory-grounded chat — plus Slack, Notion and Google Drive connectors and a Python SDK.<br />
-**Engineering.** Pluggable providers (OpenAI, Anthropic, Google, local sentence-transformers) and vector stores (Chroma, Pinecone) behind base interfaces · Whisper transcription · Redis/RQ workers · tenant- and user-scoped API keys · Alembic · Docker · CI · ~150 tests.<br />
-**Differentiator.** Swapping the model or vector database is configuration, not a rewrite.
-
-[Repository](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs) · [Architecture](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/blob/main/docs/architecture.md)
-
-<br />
-
-<img src="assets/products/versionwell.svg" width="100%" alt="Versionwell — evidence-backed migrations when APIs and SDKs change" />
-
-**Problem.** Breaking changes in APIs and SDKs force developers to find affected code, interpret migration notes, patch, and re-validate — by hand.<br />
-**In progress.** GitHub OAuth and a least-privilege GitHub App, OpenAPI ingestion and diffing, breaking-change detection, repository usage scanning, impact planning, and AI-proposed patches that are validated in isolated, ephemeral sandboxes before anyone sees them.<br />
-**Differentiator.** Customer code is treated as untrusted and every AI edit is pinned to a revision and backed by evidence. *Early-stage, private.*
-
-<br />
+<sub>[Source](https://github.com/Sarishc/darwin-ux) · [Agent architecture](https://github.com/Sarishc/darwin-ux/blob/main/docs/AGENT_ARCHITECTURE.md) · [Evaluation strategy](https://github.com/Sarishc/darwin-ux/blob/main/docs/EVALUATION_STRATEGY.md) · ~530 tests</sub>
 
 <details>
-<summary><b>More things I've built</b></summary>
+<summary><b>Two more products</b>: Engram (open source) · Versionwell (in development)</summary>
+<br />
+
+<a href="https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs"><img src="assets/products/engram.svg" width="100%" alt="Engram — a provider-agnostic memory layer for LLM apps. Architecture illustration." /></a>
+
+**Engram** is a memory layer any LLM app can share. It ingests text, PDFs, images, video and chat exports, retrieves with hybrid search, and builds a knowledge graph. Swapping OpenAI, Anthropic, Gemini or a local model, or Chroma for Pinecone, is configuration, not a rewrite.
+
+<sub>[Source](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs) · [Architecture](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/blob/main/docs/architecture.md) · ~160 tests</sub>
+
+<img src="assets/products/versionwell.svg" width="100%" alt="Versionwell — evidence-backed migrations when APIs change. Architecture illustration of a product in development." />
+
+**Versionwell** (early, private) diffs OpenAPI specs to find breaking changes, maps them to the code that uses them, and proposes patches. The patches are validated in ephemeral sandboxes before anyone reviews them. Customer code is treated as untrusted throughout.
+
+</details>
+
+<details>
+<summary><b>Earlier builds</b>: ContextOS · DeltaIQ · Forge AI · NOVA · Trackwise · Video Lakehouse</summary>
 <br />
 
 | Project | What it is | Stack |
 | :-- | :-- | :-- |
-| [ContextOS](https://github.com/Sarishc/ContextOS) | AI operating layer for internal knowledge and traceable actions | FastAPI · React · Celery · FAISS · Gemini · Redis |
-| [DeltaIQ](https://github.com/Sarishc/DeltaIQ) | Document change intelligence: versioning, impact classification, alerts | FastAPI · PostgreSQL/JSONB · Alembic · TypeScript |
-| [Forge AI](https://github.com/Sarishc/Forge-AI) | Agentic service that connects to data stacks and orchestrates pipelines | TypeScript · Temporal · BullMQ · Prisma · FastAPI |
-| [NOVA Voice AI](https://github.com/Sarishc/NOVA-Voice-AI) | Voice assistant with speech-to-text, calendar and email actions | Python · Whisper · OpenAI · FastAPI |
-| [Trackwise](https://github.com/Sarishc/Trackwise) | Workflow system turning documents into trackable cases and evidence | Next.js · FastAPI · PostgreSQL · MinIO |
-| [Video Lakehouse](https://github.com/Sarishc/Real-Time-Video-Streaming-Analytics-Lakehouse) | Streaming analytics reference pipeline | Kafka · Spark · Delta Lake · Snowflake |
+| [ContextOS](https://github.com/Sarishc/ContextOS) | AI layer over internal knowledge with traceable actions | FastAPI · React · FAISS · Gemini |
+| [DeltaIQ](https://github.com/Sarishc/DeltaIQ) | Document change intelligence and impact alerts | FastAPI · PostgreSQL · TypeScript |
+| [Forge AI](https://github.com/Sarishc/Forge-AI) | Agentic pipeline orchestration over data stacks | TypeScript · Temporal · BullMQ |
+| [NOVA Voice AI](https://github.com/Sarishc/NOVA-Voice-AI) | Voice assistant with calendar and email actions | Python · Whisper · OpenAI |
+| [Trackwise](https://github.com/Sarishc/Trackwise) | Documents to trackable cases and evidence | Next.js · FastAPI · MinIO |
+| [Video Lakehouse](https://github.com/Sarishc/Real-Time-Video-Streaming-Analytics-Lakehouse) | Streaming analytics reference pipeline | Kafka · Spark · Delta Lake |
 
 </details>
 
 ## AI engineering
 
-What I've implemented in code — not just installed.
+<img src="assets/capabilities/capability-map.svg" width="100%" alt="Capability map. AI applications: multi-provider LLMs, structured outputs, AI-native SaaS, multimodal ingestion, voice AI. Agentic systems: LangGraph orchestration, human-in-the-loop gates, durable run state, stale-run recovery, guardrails. Retrieval and memory: RAG, vector stores, hybrid search, embeddings, knowledge graphs. AI reliability: golden-set evals, prompt versioning, typed provider failures, OpenTelemetry tracing, sandboxed validation. Each is tagged with the projects that implement it." />
 
-| Capability | Where it's demonstrated |
-| :-- | :-- |
-| **Multi-provider LLM integration** | AgentReady (OpenAI, Anthropic and more per configuration) · Engram (OpenAI, Anthropic, Google, local models) |
-| **Agentic workflows with guardrails** | DarwinUX — bounded LangGraph graph, decision gates, human approval, rollback |
-| **Retrieval & memory** | Engram (hybrid retrieval, knowledge graph, Chroma/Pinecone) · DarwinUX (pgvector) · ContextOS (FAISS) |
-| **Structured outputs & validation** | DarwinUX — versioned prompts, Zod-validated UI specs · AgentReady — typed parse failures per provider |
-| **LLM evaluation** | DarwinUX — golden-set evals for retrieval, hypotheses, research, decisions, mutations, sandbox, experiments |
-| **Reliable AI orchestration** | AgentReady — durable scan state machine, heartbeats, retries, partial completion |
-| **AI observability** | DarwinUX — traced LLM port and OpenTelemetry run tracing · Heliox — OpenTelemetry, Prometheus |
-| **Speech & multimodal** | NOVA (Whisper speech-to-text) · Engram (PDF, image, video ingestion) |
-| **AI safety by design** | DarwinUX mutation safety rules · Versionwell untrusted-code sandboxing |
+<sub>Evidence: [golden-set evals](https://github.com/Sarishc/darwin-ux/blob/main/docs/EVALUATION_STRATEGY.md) · [mutation safety rules](https://github.com/Sarishc/darwin-ux/blob/main/docs/MUTATION_SAFETY.md) · [RAG design](https://github.com/Sarishc/darwin-ux/blob/main/docs/RAG_ARCHITECTURE.md) · [LLM tracing](https://github.com/Sarishc/darwin-ux/blob/main/docs/OBSERVABILITY.md) · [hybrid retrieval](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/blob/main/engram/core/retrieval.py) · [Whisper voice](https://github.com/Sarishc/NOVA-Voice-AI) · [FAISS + Gemini](https://github.com/Sarishc/ContextOS)</sub>
 
-## System architecture
+## Architecture
 
-<details open>
-<summary><b>Heliox AI</b> — multi-cloud GPU cost intelligence</summary>
+<img src="assets/architecture/darwinux-loop.svg" width="100%" alt="DarwinUX evolution loop: telemetry, signals, product memory, LangGraph research graph, decision gate, candidate spec, sandbox evaluation, experiment, human approval, next generation or rollback." />
+
+<details>
+<summary><b>DarwinUX: trade-offs and failure handling</b></summary>
+<br />
+
+- **Bounded graph over a free agent.** A fixed LangGraph topology with a decision gate (proceed · review · reject). It's less "autonomous", but every run is explainable and testable.
+- **Specs, not code.** The AI proposes a schema-validated UI spec rendered from an allowlist. It cannot touch source, auth, secrets, infra or CI.
+- **Durable by default.** Work moves through a PostgreSQL-backed queue with leases. An expired lease is retried, and repeated failures land in a dead-letter queue instead of vanishing.
+- **Every stage is evaluated.** Golden sets cover retrieval, hypotheses, decisions, mutations and sandbox output, and runs are traced with OpenTelemetry.
+- **Reversible.** Experiments get a bounded traffic share. Promotion needs a human, and rollback restores the previous generation.
+
+</details>
+
+<details>
+<summary><b>Heliox AI: system architecture</b></summary>
 <br />
 
 ```mermaid
@@ -132,69 +111,56 @@ flowchart TB
   API -.-> INFRA["Terraform → ECS Fargate · RDS · ElastiCache"]
 ```
 
+- **Unmeasured beats guessed.** Spend without agent data is reported as *unmeasured*, never estimated silently.
+- **One engine, many surfaces.** The dashboard, reports, forecasts and alerts all read the same attribution engine, so numbers can't drift apart.
+- **Releases are gated.** Production and artifact releases need explicit approval, and security scans block the pipeline.
+
 </details>
+
+### How I build
+
+<img src="assets/architecture/lifecycle.svg" width="100%" alt="Zero-to-one lifecycle with real examples: Discover (AgentReady), Define (Heliox AI), Architect (DarwinUX), Build (AgentReady), Evaluate (DarwinUX), Deploy (Heliox AI), Iterate (DarwinUX)." />
+
+**Products, not features.** Start from the user's problem and the smallest system that solves it end to end.<br />
+**Accountable AI.** Bound it, evaluate it, trace it, and keep a human at the gates that matter.<br />
+**Design for failure.** Explicit states and an honest "unknown" beat silent success.
+
+## Stack
+
+<img src="assets/skills/stack.svg" width="100%" alt="Languages: Python, TypeScript, JavaScript, SQL. AI and ML: OpenAI, Anthropic, Gemini, LangGraph, LangChain, Whisper. Frontend: Next.js, React, Tailwind CSS, tRPC. Backend: FastAPI, Node.js, SQLAlchemy, Temporal. Data and storage: PostgreSQL, pgvector, Redis, Prisma. Cloud and infra: AWS, Docker, Kubernetes, Terraform, Vercel. Data engineering: Kafka, Spark, Delta Lake. Quality and observability: pytest, Playwright, GitHub Actions, OpenTelemetry." />
+
+## Activity
+
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/shipping-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity/shipping-light.svg" />
+  <img src="assets/activity/shipping-dark.svg" width="100%" alt="Recently shipped: the latest feature and fix commits across public repositories, refreshed daily by a GitHub Action." />
+</picture>
 
 <details>
-<summary><b>DarwinUX</b> — evidence-driven, human-gated UI evolution</summary>
+<summary><b>Language mix and contribution graph</b></summary>
 <br />
 
-```mermaid
-flowchart TD
-  U["Users on Generation N UI"] -->|telemetry SDK| ING["FastAPI ingest"]
-  ING --> Q[("PostgreSQL durable queue")] --> W["Worker → behavioral signals"]
-  W --> MEM["Product memory<br/>pgvector retrieval"]
-  MEM --> G["LangGraph research graph<br/>hypothesis · evidence"]
-  G --> D{"Decision gate<br/>proceed · review · reject"}
-  D -->|proceed| M["Candidate UI-spec mutation"]
-  M --> S["Sandbox: Zod schema · jsdom render · evals"]
-  S --> E["Controlled experiment<br/>bounded traffic share"]
-  E --> H{"Human approval"}
-  H -->|promote| N["Generation N+1"]
-  H -->|reject / rollback| U
-  N --> U
-  G -.-> O["OpenTelemetry traces"]
-```
-
-</details>
-
-## Zero-to-one product engineering
-
-<img src="assets/lifecycle.svg" width="100%" alt="Idea, strategy, system design, engineering, AI integration, testing, deployment, iteration" />
-
-I take products from a blank repository to production as a single owner: framing the problem, choosing scope, designing the data model and API contracts, building the frontend and backend, integrating AI where it earns its place, writing the tests and CI, provisioning infrastructure, and iterating from telemetry.
-
-## Technical arsenal
-
-| Area | Tools I've shipped with |
-| :-- | :-- |
-| **Languages** | Python · TypeScript · JavaScript · SQL |
-| **AI & ML** | OpenAI · Anthropic · Gemini · LangGraph · LangChain · sentence-transformers · Whisper · pgvector · Chroma · Pinecone · FAISS |
-| **Frontend** | Next.js · React · Tailwind CSS · tRPC · Zod |
-| **Backend** | FastAPI · Node.js · SQLAlchemy · Pydantic · Celery · RQ · BullMQ · Temporal |
-| **Data & storage** | PostgreSQL · Redis · Prisma · Alembic · Supabase · Kafka · Spark · Delta Lake · Snowflake |
-| **Cloud & infra** | AWS (ECS Fargate, RDS, ElastiCache) · Terraform · Docker · Kubernetes · Helm · Vercel |
-| **Quality & ops** | GitHub Actions · pytest · Vitest · Playwright · OpenTelemetry · Prometheus · Sentry · Stripe · Clerk |
-
-## Engineering activity
+<picture>
+  <source media="(prefers-color-scheme: dark)" srcset="assets/activity/languages-dark.svg" />
+  <source media="(prefers-color-scheme: light)" srcset="assets/activity/languages-light.svg" />
+  <img src="assets/activity/languages-dark.svg" width="100%" alt="Language mix across public repositories pushed in the last 12 months." />
+</picture>
 
 <picture>
   <source media="(prefers-color-scheme: dark)" srcset="https://raw.githubusercontent.com/Sarishc/SarishC/output/snake-dark.svg" />
   <source media="(prefers-color-scheme: light)" srcset="https://raw.githubusercontent.com/Sarishc/SarishC/output/snake-light.svg" />
-  <img alt="Contribution graph animation" src="https://raw.githubusercontent.com/Sarishc/SarishC/output/snake-dark.svg" width="100%" />
+  <img src="https://raw.githubusercontent.com/Sarishc/SarishC/output/snake-dark.svg" width="100%" alt="Contribution graph animation" />
 </picture>
 
-## How I build
+<sub>Generated in this repo from public data only; the profile repo's own commits are excluded. Method: [docs/maintenance.md](docs/maintenance.md).</sub>
 
-- **Products, not features.** Start from the user's problem and the smallest system that solves it end to end.
-- **Make AI accountable.** Bound it, evaluate it with golden sets, trace it, and keep a human at the gates that matter.
-- **Design for partial failure.** Explicit states, retries and honest "unknown" beat silent success.
-- **Contracts outlive code.** Treat schemas, migrations and APIs as long-lived commitments.
-- **Simple to operate.** Add complexity only where the system proves it needs it.
+</details>
 
-## Connect
+## Let's connect
 
-I'm interested in **AI engineering, founding engineer, forward-deployed, and full-stack AI product roles** at teams building real AI products. If you're working on something ambitious, I'd like to hear about it.
+<a href="https://www.linkedin.com/in/sarishrchavan"><img src="assets/footer/cta.svg" width="100%" alt="Have something ambitious to build? I work with founders and engineering teams to take AI products from idea to production. Opens LinkedIn." /></a>
 
-[LinkedIn](https://www.linkedin.com/in/sarishrchavan) · [Portfolio](https://sarishchavan.vercel.app) · [Heliox AI](https://heliox-ai.vercel.app) · [AgentReady](https://agentreadyai.app)
+<p align="center"><a href="https://www.linkedin.com/in/sarishrchavan"><b>LinkedIn</b></a> · <a href="https://sarishchavan.vercel.app"><b>Portfolio</b></a> · <a href="https://heliox-ai.vercel.app">Heliox AI</a> · <a href="https://agentreadyai.app">AgentReady</a></p>
 
-<sub>Visuals are generated from <code>scripts/build_assets.py</code> and the activity graph is rebuilt daily by a GitHub Action — see <a href="MAINTAINING.md">MAINTAINING.md</a>.</sub>
+<p align="center"><sub>Every visual is generated by <a href="scripts">scripts</a> in this repo · numbers are <a href="docs/profile-audit.md#verified-numbers">reproducible</a> · <a href="docs/maintenance.md">maintenance</a> · <a href="#top">back to top ↑</a></sub></p>

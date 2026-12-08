@@ -14,6 +14,22 @@
   ],
   "shipping": [
     {
+      "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
+      "date": "2026-12-08",
+      "kind": "fix",
+      "subject": "Unignore web application library",
+      "pr": null,
+      "url": "https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/ac4179498e2ccb89e2c913c3ee53fb359afaf767"
+    },
+    {
+      "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
+      "date": "2026-12-08",
+      "kind": "fix",
+      "subject": "Move video and local models to optional extras [S-001]",
+      "pr": null,
+      "url": "https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/cecf8987df4f776b05924a1fe90e4a37370220de"
+    },
+    {
       "repo": "ContextOS",
       "date": "2026-12-07",
       "kind": "fix",
@@ -44,28 +60,12 @@
       "subject": "Add human-gated generation promotion and rollback",
       "pr": null,
       "url": "https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8"
-    },
-    {
-      "repo": "darwin-ux",
-      "date": "2026-09-28",
-      "kind": "feature",
-      "subject": "Add human-gated experiment evaluation",
-      "pr": null,
-      "url": "https://github.com/Sarishc/darwin-ux/commit/af53363fb01af02679722c6bec57eaf7ad4aeb96"
-    },
-    {
-      "repo": "ContextOS",
-      "date": "2026-01-06",
-      "kind": "feature",
-      "subject": "Refactor AI prompt and tool execution",
-      "pr": null,
-      "url": "https://github.com/Sarishc/ContextOS/commit/ed62c45b1d512c3ee6f96b64839f88243f1f08fe"
     }
   ],
   "languages": [
     {
       "language": "Python",
-      "share": 0.6616
+      "share": 0.6617
     },
     {
       "language": "TypeScript",
@@ -89,7 +89,7 @@
     },
     {
       "language": "Other",
-      "share": 0.0091
+      "share": 0.009
     }
   ]
 }

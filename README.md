@@ -271,12 +271,12 @@ flowchart TB
 <br />
 
 <!-- activity:start -->
+- `2026-12-08` **Engram** · fix: [Unignore web application library](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/ac4179498e2ccb89e2c913c3ee53fb359afaf767)
+- `2026-12-08` **Engram** · fix: [Move video and local models to optional extras [S-001]](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/cecf8987df4f776b05924a1fe90e4a37370220de)
 - `2026-12-07` **ContextOS** · fix: [Npm audit fix for browserslist (GHSA-c83g-rgw3-j3cx) and baseline-browser-mapping](https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d)
 - `2026-11-04` **Heliox AI** · merged PR: [Require explicit approval for production and artifact releases](https://github.com/Sarishc/Heliox-AI/commit/177ea6a897c2265a5d055956bc32df74354da807)
 - `2026-11-04` **Heliox AI** · feature: [Add shadow-only cloud ledger adapters and durable orchestration](https://github.com/Sarishc/Heliox-AI/commit/ac3f9bd69b5a25947c874cba50a2e01f75e8e4d6)
 - `2026-09-28` **DarwinUX** · feature: [Add human-gated generation promotion and rollback](https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8)
-- `2026-09-28` **DarwinUX** · feature: [Add human-gated experiment evaluation](https://github.com/Sarishc/darwin-ux/commit/af53363fb01af02679722c6bec57eaf7ad4aeb96)
-- `2026-01-06` **ContextOS** · feature: [Refactor AI prompt and tool execution](https://github.com/Sarishc/ContextOS/commit/ed62c45b1d512c3ee6f96b64839f88243f1f08fe)
 <!-- activity:end -->
 
 <sub>Generated daily from public data in the featured repositories only. Chores, CI, docs and merge commits are excluded, and "tests" means tests were added, not that a suite ran. Method: [docs/maintenance.md](docs/maintenance.md).</sub>

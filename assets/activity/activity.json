@@ -14,6 +14,22 @@
   ],
   "shipping": [
     {
+      "repo": "Heliox-AI",
+      "date": "2026-12-13",
+      "kind": "merged PR",
+      "subject": "HLX-107: refuse Slack webhook URLs aimed at internal or non-Slack hosts (SSRF)",
+      "pr": 57,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/46b56432f3cf630a2ceb9a69d312bd7a2d73a0bd"
+    },
+    {
+      "repo": "Heliox-AI",
+      "date": "2026-12-13",
+      "kind": "merged PR",
+      "subject": "HLX-088: recommendations show evidence, confidence, $/month and next steps",
+      "pr": 59,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/872986381cfbdb4350ad451a8ff424b6ca9b7521"
+    },
+    {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
       "date": "2026-12-08",
       "kind": "fix",
@@ -38,22 +54,6 @@
       "url": "https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d"
     },
     {
-      "repo": "Heliox-AI",
-      "date": "2026-11-04",
-      "kind": "merged PR",
-      "subject": "Require explicit approval for production and artifact releases",
-      "pr": 20,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/177ea6a897c2265a5d055956bc32df74354da807"
-    },
-    {
-      "repo": "Heliox-AI",
-      "date": "2026-11-04",
-      "kind": "feature",
-      "subject": "Add shadow-only cloud ledger adapters and durable orchestration",
-      "pr": 19,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/ac3f9bd69b5a25947c874cba50a2e01f75e8e4d6"
-    },
-    {
       "repo": "darwin-ux",
       "date": "2026-09-28",
       "kind": "feature",
@@ -65,27 +65,27 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.6617
+      "share": 0.664
     },
     {
       "language": "TypeScript",
-      "share": 0.1963
+      "share": 0.1952
     },
     {
       "language": "HTML",
-      "share": 0.097
+      "share": 0.0962
     },
     {
       "language": "Shell",
-      "share": 0.023
+      "share": 0.0228
     },
     {
       "language": "HCL",
-      "share": 0.0086
+      "share": 0.0085
     },
     {
       "language": "CSS",
-      "share": 0.0044
+      "share": 0.0043
     },
     {
       "language": "Other",

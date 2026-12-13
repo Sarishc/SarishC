@@ -271,11 +271,11 @@ flowchart TB
 <br />
 
 <!-- activity:start -->
+- `2026-12-13` **Heliox AI** · merged PR: [HLX-107: refuse Slack webhook URLs aimed at internal or non-Slack hosts (SSRF)](https://github.com/Sarishc/Heliox-AI/commit/46b56432f3cf630a2ceb9a69d312bd7a2d73a0bd)
+- `2026-12-13` **Heliox AI** · merged PR: [HLX-088: recommendations show evidence, confidence, $/month and next steps](https://github.com/Sarishc/Heliox-AI/commit/872986381cfbdb4350ad451a8ff424b6ca9b7521)
 - `2026-12-08` **Engram** · fix: [Unignore web application library](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/ac4179498e2ccb89e2c913c3ee53fb359afaf767)
 - `2026-12-08` **Engram** · fix: [Move video and local models to optional extras [S-001]](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/cecf8987df4f776b05924a1fe90e4a37370220de)
 - `2026-12-07` **ContextOS** · fix: [Npm audit fix for browserslist (GHSA-c83g-rgw3-j3cx) and baseline-browser-mapping](https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d)
-- `2026-11-04` **Heliox AI** · merged PR: [Require explicit approval for production and artifact releases](https://github.com/Sarishc/Heliox-AI/commit/177ea6a897c2265a5d055956bc32df74354da807)
-- `2026-11-04` **Heliox AI** · feature: [Add shadow-only cloud ledger adapters and durable orchestration](https://github.com/Sarishc/Heliox-AI/commit/ac3f9bd69b5a25947c874cba50a2e01f75e8e4d6)
 - `2026-09-28` **DarwinUX** · feature: [Add human-gated generation promotion and rollback](https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8)
 <!-- activity:end -->
 

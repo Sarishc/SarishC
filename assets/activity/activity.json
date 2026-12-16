@@ -16,18 +16,18 @@
     {
       "repo": "Heliox-AI",
       "date": "2026-12-16",
-      "kind": "fix",
-      "subject": "Refuse production start with a localhost or non-HTTPS FRONTEND_URL (HLX-001)",
-      "pr": 25,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/0126bc824a2ab3224eb4b0329a99638647e17a3e"
+      "kind": "merged PR",
+      "subject": "Team SSO: sign-in and sessions apply to one team",
+      "pr": 79,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/18b7e70aa48d1046bca32a81250e740506134979"
     },
     {
       "repo": "Heliox-AI",
       "date": "2026-12-16",
-      "kind": "fix",
-      "subject": "Read cost, date, service and currency by column name (HLX-029)",
-      "pr": 49,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/c675bf0b97c4782365a092b96eceda4ccb91f1e5"
+      "kind": "merged PR",
+      "subject": "Sidebar: real system status, and links to Reports and Alerts",
+      "pr": 86,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/dd858fd0ac7d05a49a117ab80382617211d13715"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -65,31 +65,31 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.6652
+      "share": 0.6767
     },
     {
       "language": "TypeScript",
-      "share": 0.1945
+      "share": 0.1892
     },
     {
       "language": "HTML",
-      "share": 0.0958
+      "share": 0.0909
     },
     {
       "language": "Shell",
-      "share": 0.0227
+      "share": 0.0215
     },
     {
       "language": "HCL",
-      "share": 0.0085
+      "share": 0.0082
     },
     {
       "language": "CSS",
-      "share": 0.0043
+      "share": 0.0041
     },
     {
       "language": "Other",
-      "share": 0.009
+      "share": 0.0094
     }
   ]
 }

@@ -271,8 +271,8 @@ flowchart TB
 <br />
 
 <!-- activity:start -->
-- `2026-12-13` **Heliox AI** · merged PR: [HLX-107: refuse Slack webhook URLs aimed at internal or non-Slack hosts (SSRF)](https://github.com/Sarishc/Heliox-AI/commit/46b56432f3cf630a2ceb9a69d312bd7a2d73a0bd)
-- `2026-12-13` **Heliox AI** · merged PR: [HLX-088: recommendations show evidence, confidence, $/month and next steps](https://github.com/Sarishc/Heliox-AI/commit/872986381cfbdb4350ad451a8ff424b6ca9b7521)
+- `2026-12-16` **Heliox AI** · fix: [Refuse production start with a localhost or non-HTTPS FRONTEND_URL (HLX-001)](https://github.com/Sarishc/Heliox-AI/commit/0126bc824a2ab3224eb4b0329a99638647e17a3e)
+- `2026-12-16` **Heliox AI** · fix: [Read cost, date, service and currency by column name (HLX-029)](https://github.com/Sarishc/Heliox-AI/commit/c675bf0b97c4782365a092b96eceda4ccb91f1e5)
 - `2026-12-08` **Engram** · fix: [Unignore web application library](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/ac4179498e2ccb89e2c913c3ee53fb359afaf767)
 - `2026-12-08` **Engram** · fix: [Move video and local models to optional extras [S-001]](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/cecf8987df4f776b05924a1fe90e4a37370220de)
 - `2026-12-07` **ContextOS** · fix: [Npm audit fix for browserslist (GHSA-c83g-rgw3-j3cx) and baseline-browser-mapping](https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d)

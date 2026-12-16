@@ -15,19 +15,19 @@
   "shipping": [
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-13",
-      "kind": "merged PR",
-      "subject": "HLX-107: refuse Slack webhook URLs aimed at internal or non-Slack hosts (SSRF)",
-      "pr": 57,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/46b56432f3cf630a2ceb9a69d312bd7a2d73a0bd"
+      "date": "2026-12-16",
+      "kind": "fix",
+      "subject": "Refuse production start with a localhost or non-HTTPS FRONTEND_URL (HLX-001)",
+      "pr": 25,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/0126bc824a2ab3224eb4b0329a99638647e17a3e"
     },
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-13",
-      "kind": "merged PR",
-      "subject": "HLX-088: recommendations show evidence, confidence, $/month and next steps",
-      "pr": 59,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/872986381cfbdb4350ad451a8ff424b6ca9b7521"
+      "date": "2026-12-16",
+      "kind": "fix",
+      "subject": "Read cost, date, service and currency by column name (HLX-029)",
+      "pr": 49,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/c675bf0b97c4782365a092b96eceda4ccb91f1e5"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -65,19 +65,19 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.664
+      "share": 0.6652
     },
     {
       "language": "TypeScript",
-      "share": 0.1952
+      "share": 0.1945
     },
     {
       "language": "HTML",
-      "share": 0.0962
+      "share": 0.0958
     },
     {
       "language": "Shell",
-      "share": 0.0228
+      "share": 0.0227
     },
     {
       "language": "HCL",

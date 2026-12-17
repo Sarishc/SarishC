@@ -15,19 +15,19 @@
   "shipping": [
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-16",
+      "date": "2026-12-17",
       "kind": "merged PR",
-      "subject": "Team SSO: sign-in and sessions apply to one team",
-      "pr": 79,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/18b7e70aa48d1046bca32a81250e740506134979"
+      "subject": "CI image gets each day's Debian security updates",
+      "pr": 93,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/4d6026a8770966951b16b103e63f72639b510166"
     },
     {
       "repo": "Heliox-AI",
       "date": "2026-12-16",
       "kind": "merged PR",
-      "subject": "Sidebar: real system status, and links to Reports and Alerts",
-      "pr": 86,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/dd858fd0ac7d05a49a117ab80382617211d13715"
+      "subject": "Team SSO: sign-in and sessions apply to one team",
+      "pr": 79,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/18b7e70aa48d1046bca32a81250e740506134979"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -65,7 +65,7 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.6767
+      "share": 0.6766
     },
     {
       "language": "TypeScript",
@@ -89,7 +89,7 @@
     },
     {
       "language": "Other",
-      "share": 0.0094
+      "share": 0.0095
     }
   ]
 }

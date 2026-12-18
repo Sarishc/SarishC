@@ -15,19 +15,19 @@
   "shipping": [
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-17",
+      "date": "2026-12-18",
       "kind": "merged PR",
-      "subject": "CI image gets each day's Debian security updates",
-      "pr": 93,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/4d6026a8770966951b16b103e63f72639b510166"
+      "subject": "Say exactly which cloud permission is missing, with least-access guides (HLX-080)",
+      "pr": 104,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/4f46fe2aa922953469ca9dc6c1deaa35f0600cb8"
     },
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-16",
+      "date": "2026-12-18",
       "kind": "merged PR",
-      "subject": "Team SSO: sign-in and sessions apply to one team",
-      "pr": 79,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/18b7e70aa48d1046bca32a81250e740506134979"
+      "subject": "Retry failed syncs and show what a sync is doing (HLX-106, HLX-030)",
+      "pr": 99,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/91c3ba77cb2495dca2a7c4ada5359d093b0c4e62"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -65,31 +65,31 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.6766
+      "share": 0.68
     },
     {
       "language": "TypeScript",
-      "share": 0.1892
+      "share": 0.1888
     },
     {
       "language": "HTML",
-      "share": 0.0909
+      "share": 0.0879
     },
     {
       "language": "Shell",
-      "share": 0.0215
+      "share": 0.0208
     },
     {
       "language": "HCL",
-      "share": 0.0082
+      "share": 0.0081
     },
     {
       "language": "CSS",
-      "share": 0.0041
+      "share": 0.0045
     },
     {
       "language": "Other",
-      "share": 0.0095
+      "share": 0.0099
     }
   ]
 }

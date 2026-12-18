@@ -271,8 +271,8 @@ flowchart TB
 <br />
 
 <!-- activity:start -->
-- `2026-12-17` **Heliox AI** · merged PR: [CI image gets each day's Debian security updates](https://github.com/Sarishc/Heliox-AI/commit/4d6026a8770966951b16b103e63f72639b510166)
-- `2026-12-16` **Heliox AI** · merged PR: [Team SSO: sign-in and sessions apply to one team](https://github.com/Sarishc/Heliox-AI/commit/18b7e70aa48d1046bca32a81250e740506134979)
+- `2026-12-18` **Heliox AI** · merged PR: [Say exactly which cloud permission is missing, with least-access guides (HLX-080)](https://github.com/Sarishc/Heliox-AI/commit/4f46fe2aa922953469ca9dc6c1deaa35f0600cb8)
+- `2026-12-18` **Heliox AI** · merged PR: [Retry failed syncs and show what a sync is doing (HLX-106, HLX-030)](https://github.com/Sarishc/Heliox-AI/commit/91c3ba77cb2495dca2a7c4ada5359d093b0c4e62)
 - `2026-12-08` **Engram** · fix: [Unignore web application library](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/ac4179498e2ccb89e2c913c3ee53fb359afaf767)
 - `2026-12-08` **Engram** · fix: [Move video and local models to optional extras [S-001]](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/cecf8987df4f776b05924a1fe90e4a37370220de)
 - `2026-12-07` **ContextOS** · fix: [Npm audit fix for browserslist (GHSA-c83g-rgw3-j3cx) and baseline-browser-mapping](https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d)

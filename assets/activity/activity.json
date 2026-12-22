@@ -15,19 +15,19 @@
   "shipping": [
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-18",
+      "date": "2026-12-22",
       "kind": "merged PR",
-      "subject": "Say exactly which cloud permission is missing, with least-access guides (HLX-080)",
-      "pr": 104,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/4f46fe2aa922953469ca9dc6c1deaa35f0600cb8"
+      "subject": "Frontend: no ESLint errors, and CI fails on new ones (HLX-051)",
+      "pr": 109,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/ae7824770cc6ab74951399fdaa918f0fb68c9ff8"
     },
     {
       "repo": "Heliox-AI",
       "date": "2026-12-18",
       "kind": "merged PR",
-      "subject": "Retry failed syncs and show what a sync is doing (HLX-106, HLX-030)",
-      "pr": 99,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/91c3ba77cb2495dca2a7c4ada5359d093b0c4e62"
+      "subject": "Say exactly which cloud permission is missing, with least-access guides (HLX-080)",
+      "pr": 104,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/4f46fe2aa922953469ca9dc6c1deaa35f0600cb8"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -65,11 +65,11 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.68
+      "share": 0.6797
     },
     {
       "language": "TypeScript",
-      "share": 0.1888
+      "share": 0.1892
     },
     {
       "language": "HTML",
@@ -89,7 +89,7 @@
     },
     {
       "language": "Other",
-      "share": 0.0099
+      "share": 0.0098
     }
   ]
 }

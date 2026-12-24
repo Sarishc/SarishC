@@ -25,9 +25,9 @@
       "repo": "Heliox-AI",
       "date": "2026-12-18",
       "kind": "merged PR",
-      "subject": "Say exactly which cloud permission is missing, with least-access guides (HLX-080)",
-      "pr": 104,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/4f46fe2aa922953469ca9dc6c1deaa35f0600cb8"
+      "subject": "Metrics of all API processes, alert rules and an outside check (HLX-105)",
+      "pr": 106,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/eb1a5d5b9fddd2cc895c8a3786e0f3c233d75558"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -65,31 +65,31 @@
   "languages": [
     {
       "language": "Python",
-      "share": 0.6797
+      "share": 0.6825
     },
     {
       "language": "TypeScript",
-      "share": 0.1892
+      "share": 0.189
     },
     {
       "language": "HTML",
-      "share": 0.0879
+      "share": 0.0861
     },
     {
       "language": "Shell",
-      "share": 0.0208
+      "share": 0.0204
     },
     {
       "language": "HCL",
-      "share": 0.0081
+      "share": 0.0079
     },
     {
       "language": "CSS",
-      "share": 0.0045
+      "share": 0.0044
     },
     {
       "language": "Other",
-      "share": 0.0098
+      "share": 0.0097
     }
   ]
 }

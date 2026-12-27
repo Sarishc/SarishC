@@ -9,25 +9,16 @@
     "Heliox-AI",
     "NOVA-Voice-AI",
     "Real-Time-Video-Streaming-Analytics-Lakehouse",
-    "Trackwise",
     "darwin-ux"
   ],
   "shipping": [
     {
       "repo": "Heliox-AI",
-      "date": "2026-12-22",
+      "date": "2026-12-27",
       "kind": "merged PR",
-      "subject": "Frontend: no ESLint errors, and CI fails on new ones (HLX-051)",
-      "pr": 109,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/ae7824770cc6ab74951399fdaa918f0fb68c9ff8"
-    },
-    {
-      "repo": "Heliox-AI",
-      "date": "2026-12-18",
-      "kind": "merged PR",
-      "subject": "Metrics of all API processes, alert rules and an outside check (HLX-105)",
-      "pr": 106,
-      "url": "https://github.com/Sarishc/Heliox-AI/commit/eb1a5d5b9fddd2cc895c8a3786e0f3c233d75558"
+      "subject": "Budgets, the finance breakdown and experiments split GPU cost by GPU-hours (HLX-059)",
+      "pr": 126,
+      "url": "https://github.com/Sarishc/Heliox-AI/commit/7d752023968f756eb4f0179a43974e0273428da4"
     },
     {
       "repo": "Engram-A-Universal-Memory-Layer-for-LLMs",
@@ -60,36 +51,44 @@
       "subject": "Add human-gated generation promotion and rollback",
       "pr": null,
       "url": "https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8"
+    },
+    {
+      "repo": "darwin-ux",
+      "date": "2026-09-28",
+      "kind": "feature",
+      "subject": "Add human-gated experiment evaluation",
+      "pr": null,
+      "url": "https://github.com/Sarishc/darwin-ux/commit/af53363fb01af02679722c6bec57eaf7ad4aeb96"
     }
   ],
   "languages": [
     {
       "language": "Python",
-      "share": 0.6825
+      "share": 0.6843
     },
     {
       "language": "TypeScript",
-      "share": 0.189
+      "share": 0.1863
     },
     {
       "language": "HTML",
-      "share": 0.0861
+      "share": 0.0873
     },
     {
       "language": "Shell",
-      "share": 0.0204
+      "share": 0.0203
     },
     {
       "language": "HCL",
-      "share": 0.0079
+      "share": 0.008
     },
     {
       "language": "CSS",
-      "share": 0.0044
+      "share": 0.0043
     },
     {
       "language": "Other",
-      "share": 0.0097
+      "share": 0.0095
     }
   ]
 }

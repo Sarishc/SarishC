@@ -271,12 +271,12 @@ flowchart TB
 <br />
 
 <!-- activity:start -->
-- `2026-12-22` **Heliox AI** · merged PR: [Frontend: no ESLint errors, and CI fails on new ones (HLX-051)](https://github.com/Sarishc/Heliox-AI/commit/ae7824770cc6ab74951399fdaa918f0fb68c9ff8)
-- `2026-12-18` **Heliox AI** · merged PR: [Metrics of all API processes, alert rules and an outside check (HLX-105)](https://github.com/Sarishc/Heliox-AI/commit/eb1a5d5b9fddd2cc895c8a3786e0f3c233d75558)
+- `2026-12-27` **Heliox AI** · merged PR: [Budgets, the finance breakdown and experiments split GPU cost by GPU-hours (HLX-059)](https://github.com/Sarishc/Heliox-AI/commit/7d752023968f756eb4f0179a43974e0273428da4)
 - `2026-12-08` **Engram** · fix: [Unignore web application library](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/ac4179498e2ccb89e2c913c3ee53fb359afaf767)
 - `2026-12-08` **Engram** · fix: [Move video and local models to optional extras [S-001]](https://github.com/Sarishc/Engram-A-Universal-Memory-Layer-for-LLMs/commit/cecf8987df4f776b05924a1fe90e4a37370220de)
 - `2026-12-07` **ContextOS** · fix: [Npm audit fix for browserslist (GHSA-c83g-rgw3-j3cx) and baseline-browser-mapping](https://github.com/Sarishc/ContextOS/commit/bfaab1bec37a086706166e57f21dbdf226ca897d)
 - `2026-09-28` **DarwinUX** · feature: [Add human-gated generation promotion and rollback](https://github.com/Sarishc/darwin-ux/commit/f6db512e98f07644874afe1af76f1fffe5eac6c8)
+- `2026-09-28` **DarwinUX** · feature: [Add human-gated experiment evaluation](https://github.com/Sarishc/darwin-ux/commit/af53363fb01af02679722c6bec57eaf7ad4aeb96)
 <!-- activity:end -->
 
 <sub>Generated daily from public data in the featured repositories only. Chores, CI, docs and merge commits are excluded, and "tests" means tests were added, not that a suite ran. Method: [docs/maintenance.md](docs/maintenance.md).</sub>
